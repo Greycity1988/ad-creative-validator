@@ -1,15 +1,15 @@
 platform: 카울리 (Cauly)
 platform_id: cauly
 official_update_date: CAULY Design Guide (작성일 미표기, 2026-11-27 받음)
-official_source_name: CAULY Design Guide (운영자 제공 PDF, 공개 링크 확인 불가)
-official_source_url: ''
+official_source_name: CAULY Design Guide (공식, cauly.net 광고 안내에서 제작가이드 다운로드)
+official_source_url: https://cauly.net/index.html#/home/ads/info
 revision_summary: '2026-11-30 CAULY Design Guide 대조로 전면 갱신: 띠배너 Type A(JPG 80KB)·Type B, 리치미디어 배경·커버, 전면배너 720×1230, 네이티브 1200×628(80KB), 퍼포맥스 이미지 7종·네이티브 11종, 포인트클릭 5종. 문서에 없는 320×480·480×320·9:16 1080×1920 등 삭제'
 last_verified_date: '2026-11-30'
 description: 띠배너 Type A·B, 리치미디어, 전면배너, 네이티브, 퍼포맥스, 포인트클릭
 verification:
   status: verified
   checked_on: '2026-11-30'
-  method: 운영자가 제공한 CAULY Design Guide(PDF) 대조
+  method: 'CAULY Design Guide(PDF) 대조 (원문 다운로드: https://cauly.net/index.html#/home/ads/info)'
 placements:
 - name: 카울리 띠배너 Type A 640×100
   exact_width: 640
@@ -21,7 +21,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 띠배너 Type A, JPG 80KB 미만. 640×100·640×200 모두 전달 필수, 좌우 30px 여유·그라데이션 필수
 - name: 카울리 띠배너 Type A 640×200
   exact_width: 640
@@ -31,7 +31,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 띠배너 Type A, JPG 80KB 미만. 640×100·640×200 모두 전달 필수, 좌우 30px 여유·그라데이션 필수
 - name: 카울리 띠배너 Type A 600×500
   exact_width: 600
@@ -41,7 +41,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 띠배너 Type A, JPG 80KB 미만. 640×100·640×200 모두 전달 필수, 좌우 30px 여유·그라데이션 필수
 - name: 카울리 띠배너 Type A 728×98 (iPad)
   exact_width: 728
@@ -51,7 +51,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 띠배너 Type A iPad 집행 시 추가, JPG 80KB 미만
 - name: 카울리 띠배너 Type B 소재 이미지 222×222
   exact_width: 222
@@ -63,7 +63,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 띠배너 Type B(기본형·앱설치형) 소재 이미지, 960×300으로 자동 생성. 투명 배경·#F3F3F3 유사 배경 불가. 형식·용량은 가이드에 없음
   unstated:
   - max_file_size
@@ -75,7 +75,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 띠배너 Type B 앱설치형 앱 아이콘(앱 마켓 등록 아이콘 그대로). 형식·용량은 가이드에 없음
   unstated:
   - max_file_size
@@ -88,7 +88,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 띠배너 리치미디어(카운트다운·포커싱·슬라이딩) 배경·배너 이미지, JPG 100KB 미만
 - name: 카울리 띠배너 리치미디어 커버 640×100
   exact_width: 640
@@ -99,7 +99,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 띠배너 리치미디어(포커싱·슬라이딩) 커버 이미지, PNG 100KB 미만, 투명 크리에이티브 권장
 - name: 카울리 띠배너 리치미디어 배경 640×200
   exact_width: 640
@@ -109,7 +109,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 띠배너 리치미디어(카운트다운·포커싱·슬라이딩) 배경·배너 이미지, JPG 100KB 미만
 - name: 카울리 띠배너 리치미디어 커버 640×200
   exact_width: 640
@@ -119,7 +119,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 띠배너 리치미디어(포커싱·슬라이딩) 커버 이미지, PNG 100KB 미만, 투명 크리에이티브 권장
 - name: 카울리 전면배너 720×1230
   exact_width: 720
@@ -129,7 +129,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 전면배너 이미지·리치미디어(동영상·카운트다운·포커싱·슬라이딩) 배경, JPG 100KB 미만. 우측 상단 90×90(동영상은 160×80) 여백
 - name: 카울리 전면배너 리치미디어 커버 720×1230
   exact_width: 720
@@ -139,7 +139,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 전면배너 리치미디어(포커싱·슬라이딩) 커버 이미지, PNG 100KB 미만
 - name: 카울리 전면배너 커스텀 프리뷰 640×960
   exact_width: 640
@@ -149,7 +149,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 전면배너 리치미디어 커스텀의 이미지 컷, JPG 컷당 80KB 미만, 최대 3컷
 - name: 카울리 네이티브 1200×628
   exact_width: 1200
@@ -159,7 +159,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 네이티브 이미지 필수 전달, JPG 80KB 미만. 1200×627·1200×600으로 자동 크롭되니 상·하단 40px에 주요 그래픽 배치 지양
 - name: 카울리 퍼포맥스 이미지 320×50
   exact_width: 320
@@ -169,7 +169,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 이미지, JPG 100KB 미만
 - name: 카울리 퍼포맥스 이미지 320×100
   exact_width: 320
@@ -179,7 +179,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 이미지, JPG 100KB 미만
 - name: 카울리 퍼포맥스 이미지 300×250
   exact_width: 300
@@ -189,7 +189,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 이미지, JPG 100KB 미만
 - name: 카울리 퍼포맥스 이미지 640×100
   exact_width: 640
@@ -199,7 +199,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 이미지, JPG 100KB 미만
 - name: 카울리 퍼포맥스 이미지 640×200
   exact_width: 640
@@ -209,7 +209,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 이미지, JPG 100KB 미만
 - name: 카울리 퍼포맥스 이미지 600×500
   exact_width: 600
@@ -219,7 +219,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 이미지, JPG 100KB 미만
 - name: 카울리 퍼포맥스 이미지 720×1230
   exact_width: 720
@@ -229,7 +229,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 이미지, JPG 100KB 미만
 - name: 카울리 퍼포맥스 네이티브 214×214 (아이콘)
   exact_width: 214
@@ -239,7 +239,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장
 - name: 카울리 퍼포맥스 네이티브 720×720
   exact_width: 720
@@ -249,7 +249,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장
 - name: 카울리 퍼포맥스 네이티브 720×480
   exact_width: 720
@@ -259,7 +259,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장
 - name: 카울리 퍼포맥스 네이티브 1080×480
   exact_width: 1080
@@ -269,7 +269,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장
 - name: 카울리 퍼포맥스 네이티브 640×200
   exact_width: 640
@@ -279,7 +279,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장
 - name: 카울리 퍼포맥스 네이티브 1200×627
   exact_width: 1200
@@ -289,7 +289,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장
 - name: 카울리 퍼포맥스 네이티브 1200×628
   exact_width: 1200
@@ -299,7 +299,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장
 - name: 카울리 퍼포맥스 네이티브 960×640
   exact_width: 960
@@ -309,7 +309,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장
 - name: 카울리 퍼포맥스 네이티브 1200×600
   exact_width: 1200
@@ -319,7 +319,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장
 - name: 카울리 퍼포맥스 네이티브 80×80
   exact_width: 80
@@ -329,7 +329,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장
 - name: 카울리 퍼포맥스 네이티브 300×300
   exact_width: 300
@@ -339,7 +339,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장
 - name: 카울리 포인트클릭 아이콘 144×144
   exact_width: 144
@@ -349,7 +349,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 포인트클릭 아이콘, JPG 또는 PNG 100KB 미만 (전달 필수)
 - name: 카울리 포인트클릭 목록배너 888×444
   exact_width: 888
@@ -359,7 +359,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 포인트클릭 목록배너, JPG 또는 PNG 100KB 미만 (전달 필수)
 - name: 카울리 포인트클릭 상세배너 1080×1170
   exact_width: 1080
@@ -369,7 +369,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 포인트클릭 상세배너, JPG 또는 PNG 100KB 미만
 - name: 카울리 포인트클릭 전면배너 1080×2340
   exact_width: 1080
@@ -379,7 +379,7 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 포인트클릭 전면배너, JPG 또는 PNG 100KB 미만
 - name: 카울리 포인트클릭 띠배너 640×100
   exact_width: 640
@@ -389,5 +389,5 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2026-11-27'
-  source: CAULY Design Guide (운영자 제공 PDF, 2026-11-27 받음)
+  source: https://cauly.net/index.html#/home/ads/info
   description: 포인트클릭 띠배너, JPG 또는 PNG 100KB 미만 (CPC 진행 시 전달 필수)
