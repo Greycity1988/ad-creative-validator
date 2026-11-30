@@ -3,6 +3,7 @@ platform_id: acetrader
 official_update_date: 2025-08 (NHN ACE 상품소개서 2025)
 official_source_name: NHN ACE 에이스트레이더 상품소개서 2025 (공식, nhnace.com에서 PDF 다운로드)
 official_source_url: https://www.nhnace.com/solutions/aceTrader/
+monitor_exclude: 규격이 상품소개서 PDF로만 제공돼 페이지 비교로 감시할 수 없음
 revision_summary: '2026-11-30 상품소개서(2025-08) 대조로 전면 갱신: 배너 14종 JPG·PNG 100KB 미만, 비디오 엔드카드 8종 100KB. 문서에 없는 네이티브·970×250·전면 320×480 등 추정 지면 삭제. 문서가 12개월을 넘어 전부 매체 확인 중'
 last_verified_date: '2026-11-30'
 description: PC·모바일 배너 14종, 비디오 엔드카드 8종 (100KB)

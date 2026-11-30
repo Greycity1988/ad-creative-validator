@@ -3,6 +3,7 @@ platform_id: adison
 official_update_date: AdiSON Offerwall 광고 제작가이드, 네이버페이·네이버웹툰 쿠키오븐 가이드 (게시일 미표기)
 official_source_name: NBT AdiSON Offerwall 광고 제작가이드 (공식, Google Slides)
 official_source_url: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+monitor_exclude: 규격이 Google Slides 문서에 있어 페이지 비교로 감시할 수 없음
 revision_summary: '2026-11-30 AdiSON Offerwall 제작가이드 대조로 전면 갱신: 목록 배너 A 720×360(200KB)·1200×627(JPG 100KB), B 144×144, 상세 720×780·627×627·416×548, 광고 상세 설명 일반·블랙, 팝업 750×750·배너 720×160(PNG 200KB). 네이버페이 목록 배너 120×120·비연동 상세 설명 800KB, 네이버웹툰 쿠키오븐 영상형 띠배너 720×210·2차 팝업 720×360(GIF 허용) 추가'
 last_verified_date: '2026-11-30'
 description: 목록 배너 A·B, 이벤트 상세 배너, 광고 상세 설명, 팝업·배너, 네이버페이·네이버웹툰 쿠키오븐
