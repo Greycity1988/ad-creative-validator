@@ -1,6 +1,7 @@
 name: Spec monitor
 
-# Weekly check of the official guide pages behind backend/specs/*.yaml.
+# Weekly check of the official guide pages behind backend/specs/*.yaml. Only spec lines (sizes, file sizes,
+# ratios, formats) are compared, numbers included; the issue shows the lines that changed.
 # Opens (or updates) one issue when a page changed or could not be checked.
 # The baseline (backend/data/spec_snapshots.json) is updated after a person reviews the change:
 #   python3 scripts/monitor_specs.py --update-baseline
@@ -50,19 +51,30 @@ jobs:
               core.info('No changes, every page checked.');
               return;
             }
+            const excluded = data.excluded || [];
+            // Lines come from third-party pages: show them only inside a code block, never as markdown.
+            const block = (c) => {
+              const clean = (l) => l.replace(/`/g, "'");
+              const rows = [...c.removed.map(l => `- ${clean(l)}`), ...c.added.map(l => `+ ${clean(l)}`)];
+              const more = (c.removed_count - c.removed.length) + (c.added_count - c.added.length);
+              return '```diff\n' + rows.join('\n') + (more > 0 ? `\n# 그 밖에 ${more}줄` : '') + '\n```';
+            };
             let body = `점검 시각(UTC): ${data.checked_at}\n\n`;
-            body += `### 내용이 바뀐 공식 가이드 (${data.changes_count})\n`;
-            body += data.changes.length ? data.changes.map(c => `- ${c.name}: ${c.url}`).join('\n') : '- 없음';
+            body += '규격 줄(크기·용량·비율·파일 형식이 적힌 줄)만 숫자까지 비교합니다. `-` 는 사라진 줄, `+` 는 새로 생긴 줄입니다.\n\n';
+            body += `### 규격이 바뀐 공식 가이드 (${data.changes_count})\n`;
+            body += data.changes.length ? data.changes.map(c => `- ${c.name}: ${c.url}\n\n${block(c)}`).join('\n\n') : '- 없음';
             body += `\n\n### 기준이 없어 비교하지 못한 페이지 (${noBaseline.length})\n`;
             body += noBaseline.length ? noBaseline.map(u => `- ${u.name}: ${u.url} — ${u.message}`).join('\n') : '- 없음';
             body += `\n\n### 점검하지 못한 페이지 (${unchecked.length})\n`;
             body += unchecked.length ? unchecked.map(u => `- ${u.name}: ${u.url || ''} — ${u.message}`).join('\n') : '- 없음';
+            body += `\n\n### 감시 제외 (${excluded.length})\n`;
+            body += excluded.length ? excluded.map(u => `- ${u.name} — ${u.message}`).join('\n') : '- 없음';
             body += `\n\n바뀐 페이지는 규격을 확인해 \`backend/specs/*.yaml\` 을 고친 뒤 기준을 갱신합니다 (Actions → Spec monitor → Run workflow → update_baseline, 열린 PR을 확인 후 머지).`;
             const label = 'spec-monitor';
             const { data: open } = await github.rest.issues.listForRepo({
               owner: context.repo.owner, repo: context.repo.repo, state: 'open', labels: label, per_page: 1,
             });
-            const title = `[규격 감시] 변경 ${data.changes_count}건 · 기준 없음 ${noBaseline.length}건 · 점검 불가 ${unchecked.length}건`;
+            const title = `[규격 감시] 변경 ${data.changes_count}건 · 기준 없음 ${noBaseline.length}건 · 점검 불가 ${unchecked.length}건 · 감시 제외 ${excluded.length}건`;
             if (open.length) {
               await github.rest.issues.update({ owner: context.repo.owner, repo: context.repo.repo, issue_number: open[0].number, title, body });
             } else {

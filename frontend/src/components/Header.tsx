@@ -45,7 +45,7 @@ export const Header: React.FC<HeaderProps> = ({
                 광고 소재 검수 시스템
               </h1>
               <span className="text-[10px] font-mono font-semibold text-slate-600 bg-slate-100 border border-slate-200 px-2 py-0.5 rounded-full flex-shrink-0 dark:text-[#AEAEAE] dark:bg-[#202126] dark:border-[#2e2f36]">
-                v2.1 Pro
+                v3.0
               </span>
               <span className="hidden xl:inline-flex items-center space-x-1 bg-slate-100 text-slate-600 text-[10px] px-2.5 py-0.5 rounded-full font-medium border border-slate-200 whitespace-nowrap flex-shrink-0 dark:bg-[#202126] dark:text-[#AEAEAE] dark:border-[#2e2f36]" title="본 검수 시스템은 정밀 픽셀 대조 및 세이프존 시각화를 위해 PC 환경에 최적화되어 있습니다.">
                 💻 PC 환경 최적화

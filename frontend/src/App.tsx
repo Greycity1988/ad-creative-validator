@@ -6,6 +6,7 @@ import { MediaSelector } from './components/MediaSelector';
 import { ResultDashboard } from './components/ResultDashboard';
 import { FeedbackModal } from './components/FeedbackModal';
 import { DonationModal } from './components/DonationModal';
+import { NoticeModal } from './components/NoticeModal';
 import { GuideModal } from './components/GuideModal';
 import { LogoModal } from './components/LogoModal';
 import { SuiteNavigationDrawer } from './components/SuiteNavigationDrawer';
@@ -328,6 +329,7 @@ export const App: React.FC = () => {
         isOpen={isLogoOpen}
         onClose={() => setIsLogoOpen(false)}
       />
+      <NoticeModal />
       <SuiteNavigationDrawer
         isOpen={isSuiteDrawerOpen}
         onClose={() => setIsSuiteDrawerOpen(false)}
