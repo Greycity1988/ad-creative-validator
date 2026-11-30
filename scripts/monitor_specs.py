@@ -154,8 +154,20 @@ def run_monitor(update_baseline: bool = False) -> int:
             })
             continue
 
-        is_new = prev is None
+        # A baseline taken from another address says nothing about this page: it needs a new baseline,
+        # not a person checking a "change" (most of the first reports were exactly this).
+        is_new = prev is None or prev.get("url") != url
         has_changed = False
+
+        if is_new and not update_baseline:
+            results.append({
+                "id": pid,
+                "name": pname,
+                "status": "NO_BASELINE",
+                "message": "기준 없음 (새 주소)" if prev is None else f"주소가 바뀌어 기준을 다시 잡아야 함 (이전: {prev.get('url')})",
+                "url": url,
+            })
+            continue
 
         if not is_new and not update_baseline:
             # Compare hash
@@ -192,6 +204,11 @@ def run_monitor(update_baseline: bool = False) -> int:
         })
 
     # Save snapshots if baseline requested or if new entries were added
+    if update_baseline:
+        # Platforms that no longer name a public page keep no stale baseline
+        current = {r["id"] for r in results if r.get("url")}
+        for pid in [k for k in snapshots if k not in current]:
+            del snapshots[pid]
     if update_baseline or not SNAPSHOT_FILE.exists():
         save_snapshots(snapshots)
         print(f"\n💾 Baseline snapshots saved to {SNAPSHOT_FILE}")
@@ -207,6 +224,8 @@ def run_monitor(update_baseline: bool = False) -> int:
                 "changes": changes,
                 # Pages that could not be checked: dead links, blocked requests, JavaScript-only pages
                 "unchecked": [r for r in results if r["status"] in ("ERROR", "UNREADABLE", "SKIPPED")],
+                # Pages that opened but have no baseline for their current address yet
+                "no_baseline": [r for r in results if r["status"] == "NO_BASELINE"],
             },
             f,
             ensure_ascii=False,
