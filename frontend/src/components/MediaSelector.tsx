@@ -110,7 +110,7 @@ export const PLATFORMS: PlatformOption[] = [
     englishName: 'Appier',
     icon: '🤖',
     badgeColor: 'border-line bg-canvas-subtle text-ink-secondary',
-    description: 'AI 쿼드/인터스티셜, 모바일 전면, 표준 배너, 반응형 네이티브',
+    description: '모바일 배너 29종, 네이티브, 카카오 네이티브·비즈보드, 네이버 스마트채널',
     category: 'network',
   },
   {

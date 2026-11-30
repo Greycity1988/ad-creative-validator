@@ -214,7 +214,7 @@ export const TARGET_CHANNELS: TargetChannelOption[] = [
     platformId: 'appier',
     categoryName: '애피어',
     keywords: ['appier'],
-    description: 'AI 쿼드/인터스티셜, 모바일 전면, 표준 배너, 네이티브',
+    description: '모바일 배너 29종, 네이티브, 카카오 네이티브·비즈보드, 네이버 스마트채널',
   },
   {
     id: 'adison',
