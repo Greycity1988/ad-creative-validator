@@ -4,12 +4,12 @@ official_update_date: 토스애즈 가이드 2026-11 수정본
 official_source_name: 토스애즈 이미지 소재 가이드 (공식)
 official_source_url: https://toss-ads.gitbook.io/guide/a-d/creative-guidelines/image
 revision_summary: 2026-11-15 공식 가이드(이미지 가이드 2026-11-13 수정) 대조. 정사각형 최소 800→1000, 16:9 최소 1200×628, 로고는 800×800 고정→1:1 400×400 이상. 행운퀴즈 로고 800×800 추가. 공식에 없는 2:1 1200×600 삭제
-last_verified_date: '2026-11-15'
-description: 광고 이미지 1:1·1.91:1·16:9·9:16 (10MB), 한 줄 배너·로고 1:1 400×400 이상, 행운퀴즈·라이브쇼핑 이미지
+last_verified_date: '2026-11-30'
+description: 광고 이미지 1:1·1.91:1·16:9·9:16 (10MB), 한 줄 배너(10MB)·로고 1:1 400×400 이상, 행운퀴즈·라이브쇼핑 이미지
 verification:
   status: verified
-  checked_on: '2026-11-15'
-  method: toss-ads.gitbook.io 소재 가이드(사이트맵 수정일 2026-09-29~11-13) 대조
+  checked_on: '2026-11-30'
+  method: toss-ads.gitbook.io 소재 가이드 대조 (2026-11-15, 2026-11-30 재대조)
 placements:
 - name: 토스 (광고 이미지 정사각형 1:1, 1000×1000 이상)
   aspect_ratio:
@@ -92,21 +92,20 @@ placements:
   - 1
   - 1
   aspect_ratio_tolerance: 0.02
-  max_file_size_kb: null
+  max_file_size_kb: 10240
   allowed_formats:
   - jpg
   - jpeg
   - png
-  description: 한 줄 배너 광고 이미지 1:1, 400×400 이상, jpg·jpeg·png. 투명·반투명 영역 불가(JPG 변환 권장)
+  description: 한 줄 배너 광고 이미지 1:1, 400×400 이상, jpg·jpeg·png, 10MB 이하. 투명·반투명 영역 불가(JPG 변환 권장)
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
   source: https://toss-ads.gitbook.io/guide/a-d/creative-guidelines/single-line-banner
   min_width: 400
   min_height: 400
   unstated:
   - aspect_ratio_tolerance
-  - max_file_size
 - name: 토스 (브랜드 로고 1:1, 400×400 이상)
   max_file_size_kb: null
   allowed_formats:
