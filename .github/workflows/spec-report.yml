@@ -95,7 +95,9 @@ jobs:
           git add backend/specs frontend/src/data/specsData.json
           git commit -m "specs: add placement from spec report #$ISSUE"
           git push --force -u origin "$branch"
-          if gh pr view "$branch" --json url --jq .url > "$OUT/pr_url.txt" 2>/dev/null; then
+          # Only an open PR counts: an earlier PR from this branch may be closed or merged.
+          gh pr list --head "$branch" --state open --json url --jq '.[0].url // ""' > "$OUT/pr_url.txt"
+          if [ -s "$OUT/pr_url.txt" ] && [ -n "$(tr -d '[:space:]' < "$OUT/pr_url.txt")" ]; then
             echo "PR already open: $(cat "$OUT/pr_url.txt")"
           elif ! gh pr create --base main --head "$branch" --title "규격 제보 #$ISSUE 반영" --body-file "$OUT/pr_body.md"; then
             {

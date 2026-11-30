@@ -117,5 +117,10 @@ jobs:
             echo "머지 전에 확인할 것: 이번 기준에 들어가는 '내용이 바뀐' 페이지는 \`backend/specs\` 규격과 대조를 마쳤는지."
             echo "머지하면 지금 상태를 기준으로 다음 주부터 다시 비교합니다."
           } > "$RUNNER_TEMP/pr_body.md"
-          gh pr view "$branch" --json url --jq .url 2>/dev/null \
-            || gh pr create --base main --head "$branch" --title "규격 감시 기준 갱신" --body-file "$RUNNER_TEMP/pr_body.md"
+          # Only an open PR counts: an earlier baseline PR from this branch may already be merged.
+          open_pr=$(gh pr list --head "$branch" --state open --json url --jq '.[0].url // ""')
+          if [ -n "$open_pr" ]; then
+            echo "PR already open: $open_pr"
+          else
+            gh pr create --base main --head "$branch" --title "규격 감시 기준 갱신" --body-file "$RUNNER_TEMP/pr_body.md"
+          fi
