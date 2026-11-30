@@ -3,13 +3,13 @@ platform_id: daangn
 official_update_date: 당근 비즈니스 가이드 2026-10 수정본
 official_source_name: 당근 광고 소재 가이드 (공식)
 official_source_url: https://businessdaangn.gitbook.io/business.daangn/ads-pro/product/creative
-revision_summary: 2026-11-15 공식 가이드(2026-10-27 수정) 대조. 이미지는 1:1 200×200 이상, JPG·JPEG·PNG(WEBP 제외), 10MB. 공식에 없는 1.91:1·4:5 피드 지면 삭제. 홈 배너·스토리·비즈프로필 규격은 매체 확인 중
-last_verified_date: '2026-11-15'
+revision_summary: 2026-11-15 공식 가이드(2026-10-27 수정) 대조. 이미지는 1:1 200×200 이상, JPG·JPEG·PNG(WEBP 제외), 10MB. 공식에 없는 1.91:1·4:5 피드 지면 삭제. 홈 배너·스토리·비즈프로필 규격은 매체 확인 중. 2026-11-30 재대조로 리드폼 이미지 1440×2560 이상 9:16 확인
+last_verified_date: '2026-11-30'
 description: 광고 이미지·브랜드 로고 1:1 (200×200 이상, 10MB), 그 밖의 홈·스토리·비즈프로필 이미지는 매체 확인 중
 verification:
   status: partial
-  checked_on: '2026-11-15'
-  method: businessdaangn.gitbook.io 광고 소재 가이드(사이트맵 수정일 2026-10-27) 대조
+  checked_on: '2026-11-30'
+  method: businessdaangn.gitbook.io 광고 소재 가이드 대조 (2026-11-15, 2026-11-30 재대조)
 placements:
 - name: 당근 (광고 이미지 1:1, 200×200 이상)
   aspect_ratio:
@@ -77,17 +77,23 @@ placements:
   - webp
   description: '당근 전문가모드 풀스크린/리드폼 세로형 규격 (권장 9:16) [매체 확인 중: 당근 광고 공식 소재 가이드(2026-10)에 이미지 규격 없음]'
   needs_confirmation: true
-- name: 당근 (리드폼 이미지 강조형 1440×2560 9:16)
-  exact_width: 1440
-  exact_height: 2560
+- name: 당근 (리드폼 이미지 9:16, 1440×2560 이상)
+  aspect_ratio:
+  - 9
+  - 16
+  aspect_ratio_tolerance: 0.01
+  min_width: 1440
+  min_height: 2560
   max_file_size_kb: 10240
   allowed_formats:
   - jpg
   - jpeg
   - png
-  - webp
-  description: '당근 리드폼 고해상도 이미지 강조형 전면 규격 (1440×2560) [매체 확인 중: 당근 광고 공식 소재 가이드(2026-10)에 이미지 규격 없음]'
-  needs_confirmation: true
+  description: 리드폼으로 고객 확보하기 캠페인 이미지. 1440×2560 이상 9:16, JPG·JPEG·PNG, 10MB 이하. 상단 14%(370px)·하단 8%(200px)에는 중요한 요소를 두지 않을 것을 권장
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://businessdaangn.gitbook.io/business.daangn/ads-pro/product/creative
 - name: 당근 (비즈프로필 커버 2:1 1200×600)
   exact_width: 1200
   exact_height: 600
