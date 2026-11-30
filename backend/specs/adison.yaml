@@ -1,15 +1,15 @@
 platform: 애디슨 오퍼월
 platform_id: adison
-official_update_date: AdiSON Offerwall 광고 제작가이드 (Google Slides, 게시일 미표기)
+official_update_date: AdiSON Offerwall 광고 제작가이드, 네이버페이·네이버웹툰 쿠키오븐 가이드 (게시일 미표기)
 official_source_name: NBT AdiSON Offerwall 광고 제작가이드 (공식, Google Slides)
 official_source_url: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
-revision_summary: '2026-11-30 AdiSON Offerwall 제작가이드 대조로 전면 갱신: 목록 배너 A 720×360(200KB)·1200×627(JPG 100KB), B 144×144, 상세 720×780·627×627·416×548, 광고 상세 설명 일반·블랙, 팝업 750×750·배너 720×160(PNG 200KB)'
+revision_summary: '2026-11-30 AdiSON Offerwall 제작가이드 대조로 전면 갱신: 목록 배너 A 720×360(200KB)·1200×627(JPG 100KB), B 144×144, 상세 720×780·627×627·416×548, 광고 상세 설명 일반·블랙, 팝업 750×750·배너 720×160(PNG 200KB). 네이버페이 목록 배너 120×120·비연동 상세 설명 800KB, 네이버웹툰 쿠키오븐 영상형 띠배너 720×210·2차 팝업 720×360(GIF 허용) 추가'
 last_verified_date: '2026-11-30'
-description: 목록 배너 A·B, 이벤트 상세 배너, 광고 상세 설명, 팝업·배너
+description: 목록 배너 A·B, 이벤트 상세 배너, 광고 상세 설명, 팝업·배너, 네이버페이·네이버웹툰 쿠키오븐
 verification:
   status: verified
   checked_on: '2026-11-30'
-  method: NBT AdiSON Offerwall 광고 제작가이드(Google Slides) 대조
+  method: NBT AdiSON Offerwall 광고 제작가이드(Google Slides) 대조, nbtads.oopy.io 네이버페이 가이드(Google Slides), 네이버웹툰 광고 가이드 센터 쿠키오븐 대조
 placements:
 - name: 애디슨 오퍼월 목록 배너 A타입 720×360
   exact_width: 720
@@ -23,7 +23,7 @@ placements:
   source_type: official_page
   source_date: '2026-11-30'
   source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
-  description: 이벤트 목록 배너 A타입(필수), PNG·JPG, 200KB 이하. 배경 흰색·회색·검정 불가
+  description: 이벤트 목록 배너 A타입(필수), PNG·JPG, 200KB 이하. 배경 흰색·회색·검정 불가. 네이버웹툰 쿠키오븐 광고 목록화면도 720×360, 200KB, PNG·JPG
 - name: 애디슨 오퍼월 목록 배너 A타입 1200×627
   exact_width: 1200
   exact_height: 627
@@ -45,7 +45,7 @@ placements:
   source_type: official_page
   source_date: '2026-11-30'
   source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
-  description: 이벤트 목록 배너 B타입(필수) 썸네일, PNG·JPG, 100KB 이내. BI는 104×104 영역 안에 상하 센터 정렬
+  description: 이벤트 목록 배너 B타입(필수) 썸네일, PNG·JPG, 100KB 이내. BI는 104×104 영역 안에 상하 센터 정렬. 네이버웹툰 쿠키오븐 참여중 영역(멀티미션)도 144×144, 100KB
 - name: 애디슨 오퍼월 이벤트 상세 배너 720×780
   exact_width: 720
   exact_height: 780
@@ -55,7 +55,7 @@ placements:
   source_type: official_page
   source_date: '2026-11-30'
   source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
-  description: 이벤트 상세 배너(필수), PNG·JPG, 400KB 이하
+  description: 이벤트 상세 배너(필수), PNG·JPG, 400KB 이하. 네이버페이 이벤트 상세 배너, 네이버웹툰 쿠키오븐 광고 상세화면·퀴즈상품도 같은 규격
 - name: 애디슨 오퍼월 이벤트 상세 배너 627×627
   exact_width: 627
   exact_height: 627
@@ -127,3 +127,54 @@ placements:
   source_date: '2026-11-30'
   source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
   description: 광고 상세 설명 블랙 버전, 가로 720·세로 가변, PNG 필수, 배경 투명, 400KB 이하
+- name: 애디슨 네이버페이 이벤트 목록 배너 120×120
+  exact_width: 120
+  exact_height: 120
+  max_file_size_kb: 100
+  allowed_formats: &id004
+  - jpg
+  - jpeg
+  - png
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://nbtads.oopy.io/naverpay-guide
+  description: 네이버페이(연동·비연동·네이버+스토어) 이벤트 목록 배너(필수) 썸네일, PNG·JPG, 100KB 이내. BI는 104×104 영역 안에
+- name: 애디슨 네이버웹툰 쿠키오븐 영상형 띠배너 720×210
+  exact_width: 720
+  exact_height: 210
+  max_file_size_kb: 200
+  allowed_formats: *id004
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://guides.advertising.webtoon.com/naverwebtoon/creative-guidelines/cookie-oven
+  description: 네이버웹툰 쿠키오븐 영상형 띠배너(CPQ 임베디드), PNG·JPG, 최대 200KB
+- name: 애디슨 네이버웹툰 쿠키오븐 2차 팝업 720×360
+  exact_width: 720
+  exact_height: 360
+  max_file_size_kb: 200
+  allowed_formats:
+  - jpg
+  - jpeg
+  - png
+  - gif
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://guides.advertising.webtoon.com/naverwebtoon/creative-guidelines/cookie-oven
+  description: 네이버웹툰 쿠키오븐 2차 팝업(구독형·CPQ·SNS바이럴형 한정), PNG·JPG·GIF, 최대 200KB
+- name: 애디슨 네이버페이 광고 상세 설명 비연동·쿠폰형 (가로 720, 세로 가변)
+  min_width: 720
+  min_height: 1
+  max_width: 720
+  max_height: 20000
+  max_file_size_kb: 800
+  allowed_formats: *id004
+  unstated:
+  - max_height
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://nbtads.oopy.io/naverpay-guide
+  description: 네이버페이 비연동·쿠폰형 광고 상세 설명, 가로 720·세로 가변, PNG·JPG, 800KB 이하 (연동형은 400KB)
