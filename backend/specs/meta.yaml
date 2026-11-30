@@ -3,12 +3,12 @@ platform_id: meta
 official_update_date: Meta 광고 가이드 (게시일 미표기)
 official_source_name: Meta 광고 가이드 — 이미지 광고 사양 (공식)
 official_source_url: https://www.facebook.com/business/ads-guide/update/image
-revision_summary: 2026-11-15 공식 가이드 placement별 대조. 피드 권장 4:5 1440×1800, 스토리·릴스 9:16 1440×2560(상단 14%·하단 35%·좌우 6% 여백), 우측 칼럼 1:1, 최대 30MB. 공식에 없는 텍스트 비율 기준과 광고주가 올릴 수 없는 Audience Network 배너 규격 삭제
-last_verified_date: '2026-11-15'
+revision_summary: '2026-11-15 공식 가이드 placement별 대조. 피드 권장 4:5 1440×1800, 스토리·릴스 9:16 1440×2560(상단 14%·하단 35%·좌우 6% 여백), 우측 칼럼 1:1, 최대 30MB. 공식에 없는 텍스트 비율 기준과 광고주가 올릴 수 없는 Audience Network 배너 규격 삭제 2026-11-30 재대조: 이미지·캐러셀 지면 11종 모두 일치'
+last_verified_date: '2026-11-30'
 description: 피드 (4:5, 1:1, 1.91:1), 스토리·릴스 (9:16), 캐러셀, 우측 칼럼, 마켓플레이스, 탐색 탭, Audience Network
 verification:
   status: verified
-  checked_on: '2026-11-15'
+  checked_on: '2026-11-30'
   method: placement별 공식 페이지(facebook.com/business/ads-guide/update/...)의 Technical requirements 대조 · 근거 기준일 = 2026-11-15 조회한 현행 공식 페이지(게시일 미표기)
 placements:
 - name: Feed Vertical (4:5)
@@ -29,7 +29,7 @@ placements:
   verified: true
   source: https://www.facebook.com/business/ads-guide/update/image/facebook-feed
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Feed Square (1:1)
   aspect_ratio:
   - 1
@@ -48,7 +48,7 @@ placements:
   unstated:
   - recommended_size
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Feed Landscape (1.91:1)
   aspect_ratio:
   - 1.91
@@ -67,7 +67,7 @@ placements:
   unstated:
   - recommended_size
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Stories/Reels (9:16)
   aspect_ratio:
   - 9
@@ -105,7 +105,7 @@ placements:
       height_ratio: 0.35
       description: 광고 문구, CTA 버튼
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Carousel (1:1)
   aspect_ratio:
   - 1
@@ -122,7 +122,7 @@ placements:
   verified: true
   source: https://www.facebook.com/business/ads-guide/update/carousel/facebook-feed
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Instagram Carousel (4:5)
   aspect_ratio:
   - 4
@@ -139,7 +139,7 @@ placements:
   verified: true
   source: https://www.facebook.com/business/ads-guide/update/carousel/instagram-feed
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Meta Audience Network (네이티브·배너·전면)
   min_width: 398
   min_height: 208
@@ -152,7 +152,7 @@ placements:
   verified: true
   source: https://www.facebook.com/business/ads-guide/update/image/audience-network-native
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Meta Facebook 우측 칼럼 (1:1)
   aspect_ratio:
   - 1
@@ -174,7 +174,7 @@ placements:
   - max_file_size
   - aspect_ratio_tolerance
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Meta Instagram 탐색 탭 (1:1 1080×1080)
   aspect_ratio:
   - 1
@@ -193,7 +193,7 @@ placements:
   unstated:
   - recommended_size
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Meta Instagram 탐색 탭 세로형 (4:5 1080×1350)
   aspect_ratio:
   - 4
@@ -212,7 +212,7 @@ placements:
   verified: true
   source: https://www.facebook.com/business/ads-guide/update/image/instagram-explore-home
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Meta 마켓플레이스 (1:1 1080×1080)
   aspect_ratio:
   - 1
@@ -231,4 +231,4 @@ placements:
   unstated:
   - aspect_ratio_tolerance
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
