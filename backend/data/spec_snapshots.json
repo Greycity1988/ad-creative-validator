@@ -7,7 +7,7 @@
     "content_length": 3263,
     "etag": "",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:19"
+    "last_checked": "2026-11-30 02:14:46"
   },
   "adpopcorn": {
     "id": "adpopcorn",
@@ -17,17 +17,7 @@
     "content_length": 1362,
     "etag": "\"1badce0af8d271e660f2d735c8682863\"",
     "last_modified": "Thu, 09 Jul 2026 05:38:19 GMT",
-    "last_checked": "2026-11-15 03:14:20"
-  },
-  "appier": {
-    "id": "appier",
-    "name": "애피어 (Appier)",
-    "url": "https://www.appier.com",
-    "content_hash": "c02ae533a0f438bb6ee31bb85c972f0c591302b7838ed343ad1954ba1c7c6ea7",
-    "content_length": 9851,
-    "etag": "",
-    "last_modified": "Fri, 13 Nov 2026 04:12:19 GMT",
-    "last_checked": "2026-11-15 03:14:20"
+    "last_checked": "2026-11-30 02:14:47"
   },
   "buzzvil": {
     "id": "buzzvil",
@@ -35,9 +25,9 @@
     "url": "https://www.buzzvil.com/ko",
     "content_hash": "1458a28d0a2d6c6a07ab649c421e0a8a079cdf5d9f0ad6e7a80b705fa7dec94b",
     "content_length": 1635,
-    "etag": "\"b161bf8b81256179dcc74caa41fd61bf\"",
+    "etag": "\"401a5a75464a6f303424a9a68fe51618\"",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:20"
+    "last_checked": "2026-11-30 02:14:47"
   },
   "coupang": {
     "id": "coupang",
@@ -52,22 +42,22 @@
   "criteo": {
     "id": "criteo",
     "name": "크리테오",
-    "url": "https://help.criteo.com",
-    "content_hash": "e8a10db130a6084d76e24325bb4d33311f6ad7fbcac2e30673d78780628f020b",
-    "content_length": 915,
-    "etag": "W/\"63093-FKg8lkr8vVJ6PdrcwZhr2aAiSwM\"",
+    "url": "https://help.retailmedia.criteo.com/kb/guide/en/creative-guidelines-1Kj4Q8vcM3/Steps/2973923",
+    "content_hash": "8d0b7efaba88107bfd281a87c50d30481c9d9ea3b9cec7809c2c29e7c7a497c4",
+    "content_length": 5781,
+    "etag": "W/\"69f4e-v1O1PJeplBMc6tNzonErw8cC3Ks\"",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:23"
+    "last_checked": "2026-11-30 02:14:52"
   },
   "daangn": {
     "id": "daangn",
     "name": "당근 (Karrot Ads)",
-    "url": "https://business.daangn.com",
-    "content_hash": "a91a719a3a4bf38b161c3707298522f83e9c4a8956ead126244aca87f6874bcd",
-    "content_length": 1901,
-    "etag": "\"13y5wvo2xnh2dbg\"",
+    "url": "https://businessdaangn.gitbook.io/business.daangn/ads-pro/product/creative",
+    "content_hash": "a00c4bcd2df798cafd416eebc86901bc4c8fd368cf85a306a223f7df0fb8bc0f",
+    "content_length": 12595,
+    "etag": "\"1eed3658487b353ee878c51e73309828\"",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:23"
+    "last_checked": "2026-11-30 02:14:53"
   },
   "dable": {
     "id": "dable",
@@ -75,49 +65,49 @@
     "url": "https://dable.io/ko",
     "content_hash": "851c03cb1920445c8d3bbe7a576cd2b9c8107d45e0f0d6cc682d39e4d94d4894",
     "content_length": 2106,
-    "etag": "\"s4knli3dqu2hy7\"",
+    "etag": "\"i1t9b2va5d2hy7\"",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:23"
+    "last_checked": "2026-11-30 02:14:53"
   },
   "google_ads": {
     "id": "google_ads",
     "name": "Google Ads",
-    "url": "https://support.google.com/google-ads/answer/1722096",
-    "content_hash": "40efef1cb6f8166872a3710e914d50e11fd95f8e1f0b6986e7830b4f7ae15ca4",
-    "content_length": 14104,
+    "url": "https://support.google.com/google-ads/answer/13676244",
+    "content_hash": "0ee81233f5969096de66d976f80c2de1232e8542b90aa2930a6e6758f42391b4",
+    "content_length": 8091,
     "etag": "",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:25"
+    "last_checked": "2026-11-30 02:14:54"
   },
   "kakao": {
     "id": "kakao",
     "name": "카카오모먼트",
     "url": "https://kakaobusiness.gitbook.io/main/ad/moment/performance/talkboard/content-guide",
-    "content_hash": "3228716acc6db38d7a2402e42cd3050064980760e4179083acfb2ae4d9438144",
-    "content_length": 21154,
-    "etag": "\"1c2738f079ef52d6143ebd05243ebdcc\"",
+    "content_hash": "df13edcabb3bbb71bfa891ea0544556ab91b795c8ce054e96c8a0bf2e6a08360",
+    "content_length": 21299,
+    "etag": "\"0abe2c2ef9447949b15a0b126f1da71b\"",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:26"
+    "last_checked": "2026-11-30 02:14:54"
   },
   "linkedin": {
     "id": "linkedin",
     "name": "링크드인 (LinkedIn)",
-    "url": "https://business.linkedin.com/advertise/ads/sponsored-content/single-image-ads/specs",
-    "content_hash": "5b527fa6cd209a6b020fc2a80951c2230250c8fc94a220746ad2279f35ef0986",
-    "content_length": 5353,
-    "etag": "W/\"3388c-660337fdd7aa5-gzip\"",
-    "last_modified": "Sat, 14 Nov 2026 02:42:45 GMT",
-    "last_checked": "2026-11-15 03:14:26"
+    "url": "https://www.linkedin.com/help/lms/answer/a426534",
+    "content_hash": "038c3c81ed152928e5dbb97d8baef032f85d26bda026e67a7e543d307788c0ad",
+    "content_length": 11796,
+    "etag": "",
+    "last_modified": "",
+    "last_checked": "2026-11-30 02:14:55"
   },
   "meta": {
     "id": "meta",
-    "name": "Meta (Facebook/Instagram)",
-    "url": "https://www.facebook.com/business/ads-guide",
-    "content_hash": "e0afddffb3857e6482cb6cc10d403be121c7f578936ebd44bd027278eebb82fb",
-    "content_length": 694,
+    "name": "META (인스타그램 / 페이스북)",
+    "url": "https://www.facebook.com/business/ads-guide/update/image",
+    "content_hash": "989c386528b9d906e2ccf488f84d095f35f65754128ead915c77a94d564758ad",
+    "content_length": 3484,
     "etag": "",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:28"
+    "last_checked": "2026-11-30 02:14:56"
   },
   "naver": {
     "id": "naver",
@@ -135,9 +125,9 @@
     "url": "https://help.pinterest.com/en/business/article/pinterest-product-specs",
     "content_hash": "fabbb422d0b527addcf675d7a4b5dd050a03c88205f5a5d77043b990f1a87c68",
     "content_length": 19585,
-    "etag": "\"1794680070\"",
-    "last_modified": "Sat, 14 Nov 2026 18:14:30 GMT",
-    "last_checked": "2026-11-15 03:14:31"
+    "etag": "\"1796004898\"",
+    "last_modified": "Mon, 30 Nov 2026 02:14:58 GMT",
+    "last_checked": "2026-11-30 02:14:58"
   },
   "rtb_house": {
     "id": "rtb_house",
@@ -145,19 +135,19 @@
     "url": "https://www.rtbhouse.com",
     "content_hash": "c2a8d8983fcf5243425fe9bfc0811ab77b0737406b9044ef8d25f3212b25e57e",
     "content_length": 5641,
-    "etag": "\"npl8iy5l123s1c\"",
+    "etag": "\"15ko5mqyj9n3kfg\"",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:35"
+    "last_checked": "2026-11-30 02:14:59"
   },
   "spotify": {
     "id": "spotify",
     "name": "스포티파이 (Spotify)",
-    "url": "https://ads.spotify.com",
-    "content_hash": "5d44135876aa27fbe278cf0484bcecfcbefd8bf8b98a7d1a1e61ec48d2c74c7c",
-    "content_length": 3736,
-    "etag": "\"x3tfjgoefr4g2u\"",
+    "url": "https://ads.spotify.com/en-US/ad-experiences/audio-ads-specs",
+    "content_hash": "1b084901c0c7274dcb17fb04e0facbd5bd923440422f890337e77e2781a45dec",
+    "content_length": 5102,
+    "etag": "\"130yzwjk26m3egs\"",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:37"
+    "last_checked": "2026-11-30 02:15:01"
   },
   "syrup": {
     "id": "syrup",
@@ -167,17 +157,17 @@
     "content_length": 2176,
     "etag": "",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:38"
+    "last_checked": "2026-11-30 02:15:04"
   },
   "taboola": {
     "id": "taboola",
     "name": "타불라 (Taboola)",
-    "url": "https://help.taboola.com",
-    "content_hash": "ec2b3c26afe7a16fbc84ab30295ba20d43e12e222df7afbb01db09926dab4cc6",
-    "content_length": 976,
-    "etag": "W/\"4441e4f8a005decbf0a92d379d6070f1\"",
+    "url": "https://realize.com/help/en/articles/8964660-video-title-and-thumbnail-best-practices",
+    "content_hash": "f83d34d4cc606e03547dcb91cba9f4bfb21d647f73c6377256e646a184f9cde7",
+    "content_length": 10914,
+    "etag": "W/\"57e9e348eafe44ebc0e515b668304620\"",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:40"
+    "last_checked": "2026-11-30 02:15:04"
   },
   "targetpick": {
     "id": "targetpick",
@@ -187,26 +177,36 @@
     "content_length": 1499,
     "etag": "",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:40"
+    "last_checked": "2026-11-30 02:15:07"
   },
   "tiktok": {
     "id": "tiktok",
     "name": "틱톡 (TikTok)",
-    "url": "https://ads.tiktok.com/help/",
-    "content_hash": "a95201988e990d24de3dd621847a59c52055d8acd24a4ea85af5456e672e2da2",
-    "content_length": 4786,
-    "etag": "\"1866c0-gnstulDQfI5w0CsDZxBk3NDAoJ0\"",
+    "url": "https://ads.tiktok.com/resources/help/article/specifications-for-pangle-ad-assets",
+    "content_hash": "39288aa1ab094428f882cdbf00954086aa9356befe32f6d44f76bad3b383e93b",
+    "content_length": 1592,
+    "etag": "\"173fa4-MRukRYAKqIiUa7L9xZfvf85ePTk\"",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:42"
+    "last_checked": "2026-11-30 02:15:09"
   },
   "toss": {
     "id": "toss",
     "name": "토스 (Toss Ads)",
-    "url": "https://toss-ads.gitbook.io/guide",
-    "content_hash": "91e810904947e42aac54de000586c4433991474c41ee85eaf28100fdea04babb",
-    "content_length": 2218,
-    "etag": "\"7170fae263ef061ae2daba5f1baa7465\"",
+    "url": "https://toss-ads.gitbook.io/guide/a-d/creative-guidelines/image",
+    "content_hash": "6786733745be47e3c92aaeb9053e5491e374684bc69057a07f3fc9dc24c98dce",
+    "content_length": 6445,
+    "etag": "\"7dbad99f5e7b95c3f4d16397732ce56a\"",
     "last_modified": "",
-    "last_checked": "2026-11-15 03:14:43"
+    "last_checked": "2026-11-30 02:15:10"
+  },
+  "snapchat": {
+    "id": "snapchat",
+    "name": "스냅챗 (Snapchat)",
+    "url": "https://forbusiness.snapchat.com/advertising/ad-formats",
+    "content_hash": "c367e816d0eb99385ec714c0f92ccca9eede40f8405fe00ea3fbdf66ee4cf244",
+    "content_length": 7969,
+    "etag": "",
+    "last_modified": "",
+    "last_checked": "2026-11-30 02:14:59"
   }
 }
