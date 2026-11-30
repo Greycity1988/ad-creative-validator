@@ -1,55 +1,129 @@
 platform: 애디슨 오퍼월
 platform_id: adison
-official_update_date: 2026.01 공식 개정
-official_source_name: NBT 애디슨 파트너스 제작 가이드
-official_source_url: https://adison.co
-revision_summary: 목록 배너 A타입 720×360, B타입 144×144, 상세 배너 720×780 및 텍스트 15/19자 규정 최신화
-last_verified_date: '2026-11-12'
-description: 목록 배너 A타입(720×360), B타입(144×144), 상세 배너(720×780)
+official_update_date: AdiSON Offerwall 광고 제작가이드 (Google Slides, 게시일 미표기)
+official_source_name: NBT AdiSON Offerwall 광고 제작가이드 (공식, Google Slides)
+official_source_url: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+revision_summary: '2026-11-30 AdiSON Offerwall 제작가이드 대조로 전면 갱신: 목록 배너 A 720×360(200KB)·1200×627(JPG 100KB), B 144×144, 상세 720×780·627×627·416×548, 광고 상세 설명 일반·블랙, 팝업 750×750·배너 720×160(PNG 200KB)'
+last_verified_date: '2026-11-30'
+description: 목록 배너 A·B, 이벤트 상세 배너, 광고 상세 설명, 팝업·배너
+verification:
+  status: verified
+  checked_on: '2026-11-30'
+  method: NBT AdiSON Offerwall 광고 제작가이드(Google Slides) 대조
 placements:
-- name: 애디슨 오퍼월 (목록 배너 A타입 720×360)
-  aspect_ratio:
-  - 2
-  - 1
-  aspect_ratio_tolerance: 0.02
+- name: 애디슨 오퍼월 목록 배너 A타입 720×360
   exact_width: 720
   exact_height: 360
   max_file_size_kb: 200
-  allowed_formats:
-  - png
+  allowed_formats: &id001
   - jpg
   - jpeg
-  text_ratio_limit: 0.25
-  text_ratio_level: warning
-- name: 애디슨 오퍼월 (목록 배너 B타입 144×144)
-  aspect_ratio:
-  - 1
-  - 1
-  aspect_ratio_tolerance: 0.02
+  - png
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+  description: 이벤트 목록 배너 A타입(필수), PNG·JPG, 200KB 이하. 배경 흰색·회색·검정 불가
+- name: 애디슨 오퍼월 목록 배너 A타입 1200×627
+  exact_width: 1200
+  exact_height: 627
+  max_file_size_kb: 100
+  allowed_formats: &id002
+  - jpg
+  - jpeg
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+  description: 이벤트 목록 배너 A타입 1200×627, JPG, 100KB 미만
+- name: 애디슨 오퍼월 목록 배너 B타입 144×144
   exact_width: 144
   exact_height: 144
   max_file_size_kb: 100
-  allowed_formats:
-  - png
-  - jpg
-  - jpeg
-  text_ratio_limit: 0.2
-  text_ratio_level: warning
-- name: 애디슨 오퍼월 (이벤트 상세 배너 720×780)
+  allowed_formats: *id001
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+  description: 이벤트 목록 배너 B타입(필수) 썸네일, PNG·JPG, 100KB 이내. BI는 104×104 영역 안에 상하 센터 정렬
+- name: 애디슨 오퍼월 이벤트 상세 배너 720×780
   exact_width: 720
   exact_height: 780
   max_file_size_kb: 400
-  allowed_formats:
-  - png
-  - jpg
-  - jpeg
-  text_ratio_limit: 0.35
-  text_ratio_level: warning
-- name: 애디슨 오퍼월 (광고 상세 설명 720×가변)
-  min_width: 720
-  min_height: 720
+  allowed_formats: *id001
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+  description: 이벤트 상세 배너(필수), PNG·JPG, 400KB 이하
+- name: 애디슨 오퍼월 이벤트 상세 배너 627×627
+  exact_width: 627
+  exact_height: 627
+  max_file_size_kb: 100
+  allowed_formats: *id002
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+  description: 이벤트 상세 배너 627×627, JPG, 100KB 미만
+- name: 애디슨 오퍼월 이벤트 상세 배너 416×548
+  exact_width: 416
+  exact_height: 548
   max_file_size_kb: 400
-  allowed_formats:
+  allowed_formats: *id001
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+  description: 이벤트 상세 배너 416×548, JPG·PNG, 400KB 이하
+- name: 애디슨 오퍼월 팝업 750×750
+  exact_width: 750
+  exact_height: 750
+  max_file_size_kb: 200
+  allowed_formats: &id003
   - png
-  - jpg
-  - jpeg
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+  description: 팝업 소재, PNG, 200KB 이하. 배경색 포함(투명 처리 X), 흰색·검정 배경 불가
+- name: 애디슨 오퍼월 배너 720×160
+  exact_width: 720
+  exact_height: 160
+  max_file_size_kb: 200
+  allowed_formats: *id003
+  require_transparency: true
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+  description: 배너 소재, PNG, 200KB 이하. 배경은 투명 처리(배경색은 색상 코드로 전달)
+- name: 애디슨 오퍼월 광고 상세 설명 (가로 720, 세로 가변)
+  min_width: 720
+  min_height: 1
+  max_width: 720
+  max_height: 20000
+  max_file_size_kb: 400
+  allowed_formats: *id001
+  unstated:
+  - max_height
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+  description: 광고 상세 설명(필요 시), 가로 720·세로 가변, PNG·JPG, 흰색(#FFFFFF) 배경만, 400KB 이하. 일반·블랙 버전 모두 제작
+- name: 애디슨 오퍼월 광고 상세 설명 (가로 720, 세로 가변) 블랙 버전
+  min_width: 720
+  min_height: 1
+  max_width: 720
+  max_height: 20000
+  max_file_size_kb: 400
+  allowed_formats: *id003
+  require_transparency: true
+  unstated:
+  - max_height
+  verified: true
+  source_type: official_page
+  source_date: '2026-11-30'
+  source: https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U
+  description: 광고 상세 설명 블랙 버전, 가로 720·세로 가변, PNG 필수, 배경 투명, 400KB 이하

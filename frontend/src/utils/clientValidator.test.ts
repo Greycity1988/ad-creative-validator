@@ -164,11 +164,11 @@ describe('specsData.json', () => {
   });
 
   it('passes a correctly sized image on a real placement with a text ratio limit', () => {
-    const adison = specs.find((s) => s.id === 'adison')!;
-    const placement = adison.placements_detail.find((p) => p.exact_width === 720 && p.exact_height === 360)!;
+    const naver = specs.find((s) => s.id === 'naver')!;
+    const placement = naver.placements_detail.find((p) => p.exact_width === 1660 && p.exact_height === 260)!;
     const result = evaluatePlacement(
       placement,
-      image({ width: 720, height: 360, format: 'PNG', aspect_ratio_value: 2, aspect_ratio: '2:1' }),
+      image({ width: 1660, height: 260, format: 'PNG', aspect_ratio_value: 1660 / 260, aspect_ratio: '83:13' }),
       ''
     );
     expect(result.overall).toBe('pass');

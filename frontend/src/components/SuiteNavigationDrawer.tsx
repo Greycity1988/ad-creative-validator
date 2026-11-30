@@ -66,7 +66,7 @@ export const SuiteNavigationDrawer: React.FC<SuiteNavigationDrawerProps> = ({
     {
       id: 'acv',
       name: 'ACV • Ad Creative Validator',
-      tagline: '32대 국내외 광고 매체 & 473+ 지면 세이프존 및 픽셀 규격 검수',
+      tagline: '32대 국내외 광고 매체 & 508+ 지면 세이프존 및 픽셀 규격 검수',
       role: '광고 소재 규격 검수',
       url: ACV_URL,
       icon: Layers,
