@@ -3,12 +3,12 @@ platform_id: linkedin
 official_update_date: LinkedIn 고객센터 (2026-08경 수정, '3개월 전')
 official_source_name: LinkedIn 단일 이미지 광고 사양 (공식 고객센터)
 official_source_url: https://www.linkedin.com/help/lms/answer/a426534
-revision_summary: 2026-11-15 공식 고객센터(약 3개월 전 수정) 대조. 최소 크기 정정(1:1 360×360, 1.91:1 640×360, 4:5 360×640)·최대 크기 추가, 4:5 권장 720×900, GIF 허용. 캐러셀 1080×1080 이상·10MB. 1200×627 중복 삭제
-last_verified_date: '2026-11-15'
+revision_summary: '2026-11-15 공식 고객센터(약 3개월 전 수정) 대조. 최소 크기 정정(1:1 360×360, 1.91:1 640×360, 4:5 360×640)·최대 크기 추가, 4:5 권장 720×900, GIF 허용. 캐러셀 1080×1080 이상·10MB. 1200×627 중복 삭제 2026-11-30 재대조: 단일 이미지 3종 일치, 캐러셀 카드는 최소 1080 → 권장 1080·최대 4320, GIF(정지) 허용으로 정정'
+last_verified_date: '2026-11-30'
 description: 단일 이미지 1.91:1·1:1·4:5 (JPG·PNG·GIF, 5MB), 캐러셀 1:1 (10MB), 텍스트 광고 로고 100×100
 verification:
   status: partial
-  checked_on: '2026-11-15'
+  checked_on: '2026-11-30'
   method: linkedin.com/help a426534, business.linkedin.com 캐러셀·텍스트 광고 사양 대조
 placements:
 - name: 링크드인 (피드 정방형 Square 1:1 1200×1200)
@@ -25,7 +25,7 @@ placements:
   description: 단일 이미지 1:1 (권장 1200×1200, 최소 360×360, 최대 4320×4320), JPG·PNG·GIF, 5MB
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
   source: https://www.linkedin.com/help/lms/answer/a426534
   recommended_width: 1200
   recommended_height: 1200
@@ -49,7 +49,7 @@ placements:
   description: 단일 이미지 4:5 권장 비율 (권장 720×900, 최소 360×640, 최대 2430×4320), JPG·PNG·GIF, 5MB
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
   source: https://www.linkedin.com/help/lms/answer/a426534
   recommended_width: 720
   recommended_height: 900
@@ -59,7 +59,7 @@ placements:
   max_height: 4320
   unstated:
   - aspect_ratio_tolerance
-- name: 링크드인 (캐러셀 카드 1:1 1080×1080)
+- name: 링크드인 (캐러셀 카드 1:1 권장 1080×1080)
   aspect_ratio:
   - 1
   - 1
@@ -69,15 +69,19 @@ placements:
   - jpg
   - jpeg
   - png
+  - gif
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
-  source: https://business.linkedin.com/advertise/ads/sponsored-content/carousel-ads/specs
-  min_width: 1080
-  min_height: 1080
+  source_date: '2026-11-30'
+  source: https://www.linkedin.com/help/lms/answer/a426534
   unstated:
   - aspect_ratio_tolerance
-  description: 캐러셀 카드 1:1, 1080×1080 이상, JPG·PNG, 10MB (기존 ACV 최소 600·5MB)
+  - min_size
+  description: 캐러셀 카드 1:1 권장 1080×1080, 최대 4320×4320, JPG·PNG·GIF(애니메이션 불가), 10MB. 312×312로 축소 노출. 최소 크기는 공식 도움말에 없음
+  max_width: 4320
+  max_height: 4320
+  recommended_width: 1080
+  recommended_height: 1080
 - name: 링크드인 (텍스트 광고 로고 1:1 100×100)
   exact_width: 100
   exact_height: 100
@@ -115,7 +119,7 @@ placements:
   description: 단일 이미지 1.91:1 권장 비율 (권장 1200×628, 최소 640×360, 최대 7680×4320), JPG·PNG·GIF, 5MB
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
   source: https://www.linkedin.com/help/lms/answer/a426534
   recommended_width: 1200
   recommended_height: 628

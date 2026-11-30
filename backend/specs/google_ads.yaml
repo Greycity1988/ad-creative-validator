@@ -3,13 +3,13 @@ platform_id: google_ads
 official_update_date: Google Ads 고객센터 (게시일 미표기)
 official_source_name: 'Google Ads 사양: 광고 형식·크기 (공식 고객센터)'
 official_source_url: https://support.google.com/google-ads/answer/13676244
-revision_summary: 2026-11-15 공식 고객센터 대조. 업로드 이미지 20종 + 지역 한정 3종(150KB), PMax·반응형·디맨드젠·앱 캠페인 이미지와 로고 권장·최소 크기. 앱 캠페인 세로형은 9:16→4:5(1200×1500), 정사각형 최소 200×200. 공식에 없는 텍스트 20% 기준, 디맨드젠 9:16 이미지, AdMob 인터스티셜·480×32
+revision_summary: 2026-11-15 공식 고객센터 대조, 2026-11-30 재대조(폴란드 지역 배너 이름 정정, 디맨드젠 로고 144×144 추가). 업로드 이미지 20종 + 지역 한정 3종(150KB), PMax·반응형·디맨드젠·앱 캠페인 이미지와 로고 권장·최소 크기. 앱 캠페인 세로형은 9:16→4:5(1200×1500), 정사각형 최소 200×200. 공식에 없는 텍스트 20% 기준, 디맨드젠 9:16 이미지, AdMob 인터스티셜·480×32
   규격 삭제
-last_verified_date: '2026-11-15'
+last_verified_date: '2026-11-30'
 description: 업로드 이미지 광고 20종 + 지역 한정 3종(150KB), PMax·반응형 디스플레이(1.91:1·1:1·4:5·9:16), 디맨드젠, 앱 캠페인, 로고
 verification:
   status: verified
-  checked_on: '2026-11-15'
+  checked_on: '2026-11-30'
   method: support.google.com/google-ads 캠페인별 사양 페이지 대조 · 근거 기준일 = 2026-11-15 조회한 현행 공식 페이지(게시일 미표기)
 placements:
 - name: PMax/Responsive Landscape (1.91:1)
@@ -32,7 +32,7 @@ placements:
   recommended_width: 1200
   recommended_height: 628
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: PMax/Responsive Square (1:1)
   aspect_ratio:
   - 1
@@ -53,7 +53,7 @@ placements:
   recommended_width: 1200
   recommended_height: 1200
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: PMax/Responsive Portrait (4:5)
   aspect_ratio:
   - 4
@@ -74,7 +74,7 @@ placements:
   recommended_width: 960
   recommended_height: 1200
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Responsive Display Vertical (9:16 900×1600)
   aspect_ratio:
   - 9
@@ -95,7 +95,7 @@ placements:
   recommended_width: 900
   recommended_height: 1600
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 300×250
   exact_width: 300
   exact_height: 250
@@ -109,7 +109,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 300×250 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 336×280
   exact_width: 336
   exact_height: 280
@@ -123,7 +123,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 336×280 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 728×90
   exact_width: 728
   exact_height: 90
@@ -137,7 +137,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 728×90 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 300×600
   exact_width: 300
   exact_height: 600
@@ -151,7 +151,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 300×600 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 320×100
   exact_width: 320
   exact_height: 100
@@ -165,7 +165,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 320×100 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 200×200
   exact_width: 200
   exact_height: 200
@@ -179,7 +179,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 200×200 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 250×250
   exact_width: 250
   exact_height: 250
@@ -193,7 +193,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 250×250 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 240×400
   exact_width: 240
   exact_height: 400
@@ -207,7 +207,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 240×400 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 468×60
   exact_width: 468
   exact_height: 60
@@ -221,7 +221,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 468×60 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 970×90
   exact_width: 970
   exact_height: 90
@@ -235,7 +235,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 970×90 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 980×120
   exact_width: 980
   exact_height: 120
@@ -249,7 +249,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 980×120 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 120×600
   exact_width: 120
   exact_height: 600
@@ -263,7 +263,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 120×600 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 160×600
   exact_width: 160
   exact_height: 600
@@ -277,7 +277,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 160×600 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 300×1050
   exact_width: 300
   exact_height: 1050
@@ -291,7 +291,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 300×1050 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 320×50
   exact_width: 320
   exact_height: 50
@@ -305,7 +305,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 320×50 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 300×50
   exact_width: 300
   exact_height: 50
@@ -319,7 +319,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 300×50 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 970×250 (빌보드)
   exact_width: 970
   exact_height: 250
@@ -333,7 +333,7 @@ placements:
   verified: true
   source: https://support.google.com/google-ads/answer/1722096
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 250×360 (트리플 와이드)
   exact_width: 250
   exact_height: 360
@@ -347,7 +347,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 250×360 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 580×400 (넷보드)
   exact_width: 580
   exact_height: 400
@@ -361,7 +361,7 @@ placements:
   source: https://support.google.com/google-ads/answer/1722096
   description: 업로드 이미지 광고 580×400 (최대 150KB, GIF 애니메이션은 5fps 미만)
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: GDN Banner 930×180 (탑 배너)
   exact_width: 930
   exact_height: 180
@@ -375,8 +375,8 @@ placements:
   verified: true
   source: https://support.google.com/google-ads/answer/1722096
   source_type: official_page
-  source_date: '2026-11-15'
-- name: GDN Banner 750×100 (폴란드 더블 빌보드)
+  source_date: '2026-11-30'
+- name: GDN Banner 750×100 (폴란드 빌보드)
   exact_width: 750
   exact_height: 100
   max_file_size_kb: 150
@@ -385,12 +385,12 @@ placements:
   - jpeg
   - png
   - gif
-  description: '지역 한정 규격: 폴란드 더블 빌보드 (최대 150KB)'
+  description: '지역 한정 규격: 폴란드 빌보드 PL billboard (최대 150KB)'
   verified: true
   source: https://support.google.com/google-ads/answer/1722096
   source_type: official_page
-  source_date: '2026-11-15'
-- name: GDN Banner 750×200 (폴란드 트리플 빌보드)
+  source_date: '2026-11-30'
+- name: GDN Banner 750×200 (폴란드 더블 빌보드)
   exact_width: 750
   exact_height: 200
   max_file_size_kb: 150
@@ -399,12 +399,12 @@ placements:
   - jpeg
   - png
   - gif
-  description: '지역 한정 규격: 폴란드 트리플 빌보드 (최대 150KB)'
+  description: '지역 한정 규격: 폴란드 더블 빌보드 PL double billboard (최대 150KB)'
   verified: true
   source: https://support.google.com/google-ads/answer/1722096
   source_type: official_page
-  source_date: '2026-11-15'
-- name: GDN Banner 750×300 (폴란드 파노라마)
+  source_date: '2026-11-30'
+- name: GDN Banner 750×300 (폴란드 트리플 빌보드)
   exact_width: 750
   exact_height: 300
   max_file_size_kb: 150
@@ -413,11 +413,11 @@ placements:
   - jpeg
   - png
   - gif
-  description: '지역 한정 규격: 폴란드 파노라마 (최대 150KB)'
+  description: '지역 한정 규격: 폴란드 트리플 빌보드 PL triple billboard (최대 150KB)'
   verified: true
   source: https://support.google.com/google-ads/answer/1722096
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Demand Gen Landscape (1.91:1 1200×628)
   aspect_ratio:
   - 1.91
@@ -439,7 +439,7 @@ placements:
   recommended_width: 1200
   recommended_height: 628
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Demand Gen Square (1:1 1200×1200)
   aspect_ratio:
   - 1
@@ -461,7 +461,27 @@ placements:
   recommended_width: 1200
   recommended_height: 1200
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
+- name: Demand Gen Logo (1:1 144×144 이상)
+  aspect_ratio:
+  - 1
+  - 1
+  aspect_ratio_tolerance: 0.02
+  min_width: 144
+  min_height: 144
+  max_file_size_kb: null
+  allowed_formats:
+  - jpg
+  - jpeg
+  - png
+  description: 디맨드젠 로고 1:1 (권장 1200×1200, 최소 144×144)
+  verified: true
+  source: https://support.google.com/google-ads/answer/17091672
+  unstated:
+  - aspect_ratio_tolerance
+  - max_file_size
+  source_type: official_page
+  source_date: '2026-11-30'
 - name: Demand Gen Portrait (4:5 960×1200)
   aspect_ratio:
   - 4
@@ -483,7 +503,7 @@ placements:
   recommended_width: 960
   recommended_height: 1200
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Google App 캠페인 가로형 (1.91:1 1200×628)
   aspect_ratio:
   - 1.91
@@ -504,7 +524,7 @@ placements:
   recommended_width: 1200
   recommended_height: 628
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Google App 캠페인 정사각형 (1:1 1200×1200)
   aspect_ratio:
   - 1
@@ -525,7 +545,7 @@ placements:
   recommended_width: 1200
   recommended_height: 1200
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Google App 캠페인 세로형 (4:5 1200×1500)
   aspect_ratio:
   - 4
@@ -546,7 +566,7 @@ placements:
   recommended_width: 1200
   recommended_height: 1500
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Google Ads Logo (1:1 정사각형 로고)
   aspect_ratio:
   - 1
@@ -567,7 +587,7 @@ placements:
   recommended_width: 1200
   recommended_height: 1200
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
 - name: Google Ads Logo (4:1 가로형 로고)
   aspect_ratio:
   - 4
@@ -588,4 +608,4 @@ placements:
   recommended_width: 1200
   recommended_height: 300
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'

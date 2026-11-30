@@ -3,12 +3,12 @@ platform_id: taboola
 official_update_date: Realize(타불라) 고객센터 (게시일 미표기)
 official_source_name: Realize(Taboola) 썸네일·디스플레이 광고 가이드 (공식)
 official_source_url: https://realize.com/help/en/articles/8964660-video-title-and-thumbnail-best-practices
-revision_summary: 2026-11-15 공식 고객센터 대조. 네이티브 썸네일 16:9·4:3·1:1, 최소 400×350, 5MB. 디스플레이 IAB 7종과 9:16·16:9, 2MB. 공식 비율에 없는 1.91:1 삭제, 300×250·300×600·9:16은 디스플레이 규격(2MB)으로 정정
-last_verified_date: '2026-11-15'
+revision_summary: '2026-11-15 공식 고객센터 대조. 네이티브 썸네일 16:9·4:3·1:1, 최소 400×350, 5MB. 디스플레이 IAB 7종과 9:16·16:9, 2MB. 공식 비율에 없는 1.91:1 삭제, 300×250·300×600·9:16은 디스플레이 규격(2MB)으로 정정 2026-11-30 재대조: 네이티브 썸네일·디스플레이 9종 일치(디스플레이 문서 주소가 vertical-display-ads로 바뀜)'
+last_verified_date: '2026-11-30'
 description: 네이티브 썸네일 16:9(권장 1200×674)·4:3·1:1 (5MB), 디스플레이 IAB 7종·9:16·16:9 (2MB)
 verification:
   status: verified
-  checked_on: '2026-11-15'
+  checked_on: '2026-11-30'
   method: realize.com/help 썸네일 모범 사례·디스플레이 광고 문서 대조
 placements:
 - name: 타불라 (네이티브 추천 가로형 16:9 1200×674)
@@ -25,7 +25,7 @@ placements:
   description: 네이티브 썸네일 16:9 권장 (1200×674, 최소 400×350), 5MB, JPEG 권장(PNG·GIF 가능)
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
   source: https://realize.com/help/en/articles/8964660-video-title-and-thumbnail-best-practices
   min_width: 400
   min_height: 350
@@ -46,7 +46,7 @@ placements:
   - gif
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
   source: https://realize.com/help/en/articles/8964660-video-title-and-thumbnail-best-practices
   min_width: 400
   min_height: 350
@@ -67,7 +67,7 @@ placements:
   description: 네이티브 썸네일 4:3 (최소 400×350), 5MB
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
+  source_date: '2026-11-30'
   source: https://realize.com/help/en/articles/8964660-video-title-and-thumbnail-best-practices
   min_width: 400
   min_height: 350
@@ -84,8 +84,8 @@ placements:
   - gif
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
-  source: https://realize.com/help/en/articles/10693567-display-ads
+  source_date: '2026-11-30'
+  source: https://realize.com/help/en/articles/10693567-vertical-display-ads
   description: Vertical/Display 광고 Medium Rectangle 300×250, JPEG·PNG·GIF, 2MB
 - name: 타불라 디스플레이 (Half Page 300×600)
   exact_width: 300
@@ -98,8 +98,8 @@ placements:
   - gif
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
-  source: https://realize.com/help/en/articles/10693567-display-ads
+  source_date: '2026-11-30'
+  source: https://realize.com/help/en/articles/10693567-vertical-display-ads
   description: Vertical/Display 광고 Half Page 300×600, JPEG·PNG·GIF, 2MB
 - name: 타불라 디스플레이 (Mobile Leaderboard 320×50)
   exact_width: 320
@@ -112,8 +112,8 @@ placements:
   - gif
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
-  source: https://realize.com/help/en/articles/10693567-display-ads
+  source_date: '2026-11-30'
+  source: https://realize.com/help/en/articles/10693567-vertical-display-ads
   description: Vertical/Display 광고 Mobile Leaderboard 320×50, JPEG·PNG·GIF, 2MB
 - name: 타불라 디스플레이 (Leaderboard 728×90)
   exact_width: 728
@@ -126,8 +126,8 @@ placements:
   - gif
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
-  source: https://realize.com/help/en/articles/10693567-display-ads
+  source_date: '2026-11-30'
+  source: https://realize.com/help/en/articles/10693567-vertical-display-ads
   description: Vertical/Display 광고 Leaderboard 728×90, JPEG·PNG·GIF, 2MB
 - name: 타불라 디스플레이 (Billboard 970×250)
   exact_width: 970
@@ -140,8 +140,8 @@ placements:
   - gif
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
-  source: https://realize.com/help/en/articles/10693567-display-ads
+  source_date: '2026-11-30'
+  source: https://realize.com/help/en/articles/10693567-vertical-display-ads
   description: Vertical/Display 광고 Billboard 970×250, JPEG·PNG·GIF, 2MB
 - name: 타불라 디스플레이 (Skyscraper 160×600)
   exact_width: 160
@@ -154,8 +154,8 @@ placements:
   - gif
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
-  source: https://realize.com/help/en/articles/10693567-display-ads
+  source_date: '2026-11-30'
+  source: https://realize.com/help/en/articles/10693567-vertical-display-ads
   description: Vertical/Display 광고 Skyscraper 160×600, JPEG·PNG·GIF, 2MB
 - name: 타불라 디스플레이 (Square 250×250)
   exact_width: 250
@@ -168,8 +168,8 @@ placements:
   - gif
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
-  source: https://realize.com/help/en/articles/10693567-display-ads
+  source_date: '2026-11-30'
+  source: https://realize.com/help/en/articles/10693567-vertical-display-ads
   description: Vertical/Display 광고 Square 250×250, JPEG·PNG·GIF, 2MB
 - name: 타불라 디스플레이 (Portrait 9:16)
   aspect_ratio:
@@ -186,8 +186,8 @@ placements:
   - gif
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
-  source: https://realize.com/help/en/articles/10693567-display-ads
+  source_date: '2026-11-30'
+  source: https://realize.com/help/en/articles/10693567-vertical-display-ads
   unstated:
   - aspect_ratio_tolerance
   - min_size
@@ -207,8 +207,8 @@ placements:
   - gif
   verified: true
   source_type: official_page
-  source_date: '2026-11-15'
-  source: https://realize.com/help/en/articles/10693567-display-ads
+  source_date: '2026-11-30'
+  source: https://realize.com/help/en/articles/10693567-vertical-display-ads
   unstated:
   - aspect_ratio_tolerance
   - min_size
