@@ -2,260 +2,459 @@
   {
     "id": "acetrader",
     "name": "에이스트레이더 (AceTrader)",
-    "description": "반응형 네이티브 배너, 표준 IAB 디스플레이 배너",
-    "official_update_date": "2026.03 공식 개정",
-    "official_source_name": "NHN ACE 에이스트레이더 공식 가이드",
-    "official_source_url": "https://www.acetrader.co.kr",
-    "revision_summary": "반응형 네이티브 배너 1200×627(최대 4MB), 표준 디스플레이 배너 6종(300×250, 728×90, 320×50 등) 반영",
-    "last_verified_date": "2026-11-12",
+    "description": "PC·모바일 배너 14종, 비디오 엔드카드 8종 (100KB)",
+    "official_update_date": "2025-08 (NHN ACE 상품소개서 2025)",
+    "official_source_name": "NHN ACE 에이스트레이더 상품소개서 2025 (공식, nhnace.com에서 PDF 다운로드)",
+    "official_source_url": "https://www.nhnace.com/solutions/aceTrader/",
+    "revision_summary": "2026-11-30 상품소개서(2025-08) 대조로 전면 갱신: 배너 14종 JPG·PNG 100KB 미만, 비디오 엔드카드 8종 100KB. 문서에 없는 네이티브·970×250·전면 320×480 등 추정 지면 삭제. 문서가 12개월을 넘어 전부 매체 확인 중",
+    "last_verified_date": "2026-11-30",
     "verification": {
-      "status": "unverified"
+      "status": "partial",
+      "checked_on": "2026-11-30",
+      "method": "NHN ACE 상품소개서 2025(PDF, 2025-08-28 작성) 대조. 12개월 지난 문서라 매체 확인 중으로 표시 (원문 다운로드: https://www.nhnace.com/solutions/aceTrader/)"
     },
-    "placements_count": 15,
+    "placements_count": 22,
     "placements": [
-      "에이스트레이더 (반응형 네이티브 배너 1.91:1 1200×627)",
-      "에이스트레이더 (고정 배너 300×250)",
-      "에이스트레이더 (고정 배너 728×90)",
-      "에이스트레이더 (고정 배너 320×50)",
-      "에이스트레이더 (고정 배너 320×100)",
-      "에이스트레이더 (고정 배너 300×600)",
-      "에이스트레이더 (네이티브 정방형 배너 1:1 627×627)",
-      "에이스트레이더 (네이티브 브랜드 로고/아이콘 1:1 144×144)",
-      "에이스트레이더 (모바일 전면 배너 640×960)",
-      "에이스트레이더 (반응형 네이티브 배너 1.91:1 1200×628)",
-      "에이스트레이더 (고정 배너 160×600)",
-      "에이스트레이더 (고정 배너 970×250)",
-      "에이스트레이더 (모바일 전면 배너 세로 320×480)",
-      "에이스트레이더 (모바일 전면 배너 가로 480×320)",
-      "에이스트레이더 (고정 배너 250×250)"
+      "에이스트레이더 배너 120×600",
+      "에이스트레이더 배너 160×600",
+      "에이스트레이더 배너 200×200",
+      "에이스트레이더 배너 250×250",
+      "에이스트레이더 배너 300×250",
+      "에이스트레이더 배너 300×600",
+      "에이스트레이더 배너 320×100",
+      "에이스트레이더 배너 320×50",
+      "에이스트레이더 배너 468×60",
+      "에이스트레이더 배너 728×90",
+      "에이스트레이더 배너 970×90",
+      "에이스트레이더 배너 640×100",
+      "에이스트레이더 배너 640×200",
+      "에이스트레이더 배너 640×960",
+      "에이스트레이더 비디오 엔드카드 640×360",
+      "에이스트레이더 비디오 엔드카드 1280×720",
+      "에이스트레이더 비디오 엔드카드 1920×1080",
+      "에이스트레이더 비디오 엔드카드 2560×1440",
+      "에이스트레이더 비디오 엔드카드 640×480",
+      "에이스트레이더 비디오 엔드카드 1280×960",
+      "에이스트레이더 비디오 엔드카드 1440×1080",
+      "에이스트레이더 비디오 엔드카드 2048×1536"
     ],
     "placements_detail": [
       {
-        "name": "에이스트레이더 (반응형 네이티브 배너 1.91:1 1200×627)",
-        "aspect_ratio": [
-          1.91,
-          1
-        ],
-        "aspect_ratio_tolerance": 0.02,
-        "min_width": 1200,
-        "min_height": 627,
-        "recommended_width": 1200,
-        "recommended_height": 627,
-        "max_file_size_kb": 4000,
+        "name": "에이스트레이더 배너 120×600",
+        "exact_width": 120,
+        "exact_height": 600,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
           "jpeg",
           "png"
         ],
-        "description": "에이스트레이더 메인 반응형 네이티브 배너 (최대 4MB)",
-        "dimension_str": "권장 1200×627px",
-        "aspect_ratio_str": "1.91:1"
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "120×600px",
+        "aspect_ratio_str": ""
       },
       {
-        "name": "에이스트레이더 (고정 배너 300×250)",
-        "exact_width": 300,
-        "exact_height": 250,
-        "max_file_size_kb": 200,
+        "name": "에이스트레이더 배너 160×600",
+        "exact_width": 160,
+        "exact_height": 600,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
           "jpeg",
-          "png",
-          "gif"
+          "png"
         ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "160×600px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "에이스트레이더 배너 200×200",
+        "exact_width": 200,
+        "exact_height": 200,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "200×200px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "에이스트레이더 배너 250×250",
+        "exact_width": 250,
+        "exact_height": 250,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "250×250px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "에이스트레이더 배너 300×250",
+        "exact_width": 300,
+        "exact_height": 250,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (PC·모바일 웹·앱), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
         "dimension_str": "300×250px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "에이스트레이더 (고정 배너 728×90)",
-        "exact_width": 728,
-        "exact_height": 90,
-        "max_file_size_kb": 200,
+        "name": "에이스트레이더 배너 300×600",
+        "exact_width": 300,
+        "exact_height": 600,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
           "jpeg",
-          "png",
-          "gif"
+          "png"
         ],
-        "dimension_str": "728×90px",
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (PC·모바일 웹), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "300×600px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "에이스트레이더 (고정 배너 320×50)",
+        "name": "에이스트레이더 배너 320×100",
+        "exact_width": 320,
+        "exact_height": 100,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "320×100px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "에이스트레이더 배너 320×50",
         "exact_width": 320,
         "exact_height": 50,
         "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
           "jpeg",
-          "png",
-          "gif"
+          "png"
         ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
         "dimension_str": "320×50px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "에이스트레이더 (고정 배너 320×100)",
-        "exact_width": 320,
-        "exact_height": 100,
-        "max_file_size_kb": 150,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png",
-          "gif"
-        ],
-        "dimension_str": "320×100px",
-        "aspect_ratio_str": ""
-      },
-      {
-        "name": "에이스트레이더 (고정 배너 300×600)",
-        "exact_width": 300,
-        "exact_height": 600,
-        "max_file_size_kb": 250,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png",
-          "gif"
-        ],
-        "dimension_str": "300×600px",
-        "aspect_ratio_str": ""
-      },
-      {
-        "name": "에이스트레이더 (네이티브 정방형 배너 1:1 627×627)",
-        "aspect_ratio": [
-          1,
-          1
-        ],
-        "aspect_ratio_tolerance": 0.02,
-        "exact_width": 627,
-        "exact_height": 627,
-        "max_file_size_kb": 2048,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png"
-        ],
-        "description": "에이스트레이더 1:1 정방형 네이티브 피드 배너 (627×627)",
-        "dimension_str": "627×627px",
-        "aspect_ratio_str": "1:1"
-      },
-      {
-        "name": "에이스트레이더 (네이티브 브랜드 로고/아이콘 1:1 144×144)",
-        "exact_width": 144,
-        "exact_height": 144,
+        "name": "에이스트레이더 배너 468×60",
+        "exact_width": 468,
+        "exact_height": 60,
         "max_file_size_kb": 100,
         "allowed_formats": [
-          "png",
           "jpg",
-          "jpeg"
+          "jpeg",
+          "png"
         ],
-        "description": "에이스트레이더 네이티브 브랜드 CI 로고/아이콘 (144×144)",
-        "dimension_str": "144×144px",
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "468×60px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "에이스트레이더 (모바일 전면 배너 640×960)",
-        "exact_width": 640,
-        "exact_height": 960,
-        "max_file_size_kb": 300,
+        "name": "에이스트레이더 배너 728×90",
+        "exact_width": 728,
+        "exact_height": 90,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
           "jpeg",
           "png"
         ],
-        "description": "에이스트레이더 모바일 풀스크린 전면 배너 (640×960)",
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "728×90px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "에이스트레이더 배너 970×90",
+        "exact_width": 970,
+        "exact_height": 90,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "970×90px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "에이스트레이더 배너 640×100",
+        "exact_width": 640,
+        "exact_height": 100,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (모바일 웹·앱), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "640×100px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "에이스트레이더 배너 640×200",
+        "exact_width": 640,
+        "exact_height": 200,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (모바일 웹·앱), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "640×200px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "에이스트레이더 배너 640×960",
+        "exact_width": 640,
+        "exact_height": 960,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "배너 (모바일 앱), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중",
+        "needs_confirmation": true,
         "dimension_str": "640×960px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "에이스트레이더 (반응형 네이티브 배너 1.91:1 1200×628)",
-        "aspect_ratio": [
-          1.91,
-          1
-        ],
-        "aspect_ratio_tolerance": 0.02,
-        "recommended_width": 1200,
-        "recommended_height": 628,
-        "min_width": 800,
-        "min_height": 418,
-        "max_file_size_kb": 4000,
+        "name": "에이스트레이더 비디오 엔드카드 640×360",
+        "exact_width": 640,
+        "exact_height": 360,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
           "jpeg",
           "png"
         ],
-        "dimension_str": "권장 1200×628px",
-        "aspect_ratio_str": "1.91:1"
-      },
-      {
-        "name": "에이스트레이더 (고정 배너 160×600)",
-        "exact_width": 160,
-        "exact_height": 600,
-        "max_file_size_kb": 250,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png",
-          "gif"
-        ],
-        "dimension_str": "160×600px",
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 640×360), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "640×360px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "에이스트레이더 (고정 배너 970×250)",
-        "exact_width": 970,
-        "exact_height": 250,
-        "max_file_size_kb": 300,
+        "name": "에이스트레이더 비디오 엔드카드 1280×720",
+        "exact_width": 1280,
+        "exact_height": 720,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
           "jpeg",
-          "png",
-          "gif"
+          "png"
         ],
-        "dimension_str": "970×250px",
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1280×720), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "1280×720px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "에이스트레이더 (모바일 전면 배너 세로 320×480)",
-        "exact_width": 320,
+        "name": "에이스트레이더 비디오 엔드카드 1920×1080",
+        "exact_width": 1920,
+        "exact_height": 1080,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1920×1080), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "1920×1080px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "에이스트레이더 비디오 엔드카드 2560×1440",
+        "exact_width": 2560,
+        "exact_height": 1440,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 2560×1440), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "2560×1440px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "에이스트레이더 비디오 엔드카드 640×480",
+        "exact_width": 640,
         "exact_height": 480,
-        "max_file_size_kb": 200,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
           "jpeg",
-          "png",
-          "gif"
+          "png"
         ],
-        "dimension_str": "320×480px",
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 640×480), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "640×480px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "에이스트레이더 (모바일 전면 배너 가로 480×320)",
-        "exact_width": 480,
-        "exact_height": 320,
-        "max_file_size_kb": 200,
+        "name": "에이스트레이더 비디오 엔드카드 1280×960",
+        "exact_width": 1280,
+        "exact_height": 960,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
           "jpeg",
-          "png",
-          "gif"
+          "png"
         ],
-        "dimension_str": "480×320px",
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1280×960), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "1280×960px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "에이스트레이더 (고정 배너 250×250)",
-        "exact_width": 250,
-        "exact_height": 250,
-        "max_file_size_kb": 200,
+        "name": "에이스트레이더 비디오 엔드카드 1440×1080",
+        "exact_width": 1440,
+        "exact_height": 1080,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
           "jpeg",
-          "png",
-          "gif"
+          "png"
         ],
-        "dimension_str": "250×250px",
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1440×1080), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "1440×1080px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "에이스트레이더 비디오 엔드카드 2048×1536",
+        "exact_width": 2048,
+        "exact_height": 1536,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-08-28",
+        "source": "https://www.nhnace.com/solutions/aceTrader/",
+        "description": "앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 2048×1536), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중",
+        "needs_confirmation": true,
+        "dimension_str": "2048×1536px",
         "aspect_ratio_str": ""
       }
     ]
@@ -263,89 +462,213 @@
   {
     "id": "adison",
     "name": "애디슨 오퍼월",
-    "description": "목록 배너 A타입(720×360), B타입(144×144), 상세 배너(720×780)",
-    "official_update_date": "2026.01 공식 개정",
-    "official_source_name": "NBT 애디슨 파트너스 제작 가이드",
-    "official_source_url": "https://adison.co",
-    "revision_summary": "목록 배너 A타입 720×360, B타입 144×144, 상세 배너 720×780 및 텍스트 15/19자 규정 최신화",
-    "last_verified_date": "2026-11-12",
+    "description": "목록 배너 A·B, 이벤트 상세 배너, 광고 상세 설명, 팝업·배너",
+    "official_update_date": "AdiSON Offerwall 광고 제작가이드 (Google Slides, 게시일 미표기)",
+    "official_source_name": "NBT AdiSON Offerwall 광고 제작가이드 (공식, Google Slides)",
+    "official_source_url": "https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U",
+    "revision_summary": "2026-11-30 AdiSON Offerwall 제작가이드 대조로 전면 갱신: 목록 배너 A 720×360(200KB)·1200×627(JPG 100KB), B 144×144, 상세 720×780·627×627·416×548, 광고 상세 설명 일반·블랙, 팝업 750×750·배너 720×160(PNG 200KB)",
+    "last_verified_date": "2026-11-30",
     "verification": {
-      "status": "unverified"
+      "status": "verified",
+      "checked_on": "2026-11-30",
+      "method": "NBT AdiSON Offerwall 광고 제작가이드(Google Slides) 대조"
     },
-    "placements_count": 4,
+    "placements_count": 10,
     "placements": [
-      "애디슨 오퍼월 (목록 배너 A타입 720×360)",
-      "애디슨 오퍼월 (목록 배너 B타입 144×144)",
-      "애디슨 오퍼월 (이벤트 상세 배너 720×780)",
-      "애디슨 오퍼월 (광고 상세 설명 720×가변)"
+      "애디슨 오퍼월 목록 배너 A타입 720×360",
+      "애디슨 오퍼월 목록 배너 A타입 1200×627",
+      "애디슨 오퍼월 목록 배너 B타입 144×144",
+      "애디슨 오퍼월 이벤트 상세 배너 720×780",
+      "애디슨 오퍼월 이벤트 상세 배너 627×627",
+      "애디슨 오퍼월 이벤트 상세 배너 416×548",
+      "애디슨 오퍼월 팝업 750×750",
+      "애디슨 오퍼월 배너 720×160",
+      "애디슨 오퍼월 광고 상세 설명 (가로 720, 세로 가변)",
+      "애디슨 오퍼월 광고 상세 설명 (가로 720, 세로 가변) 블랙 버전"
     ],
     "placements_detail": [
       {
-        "name": "애디슨 오퍼월 (목록 배너 A타입 720×360)",
-        "aspect_ratio": [
-          2,
-          1
-        ],
-        "aspect_ratio_tolerance": 0.02,
+        "name": "애디슨 오퍼월 목록 배너 A타입 720×360",
         "exact_width": 720,
         "exact_height": 360,
         "max_file_size_kb": 200,
         "allowed_formats": [
-          "png",
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_page",
+        "source_date": "2026-11-30",
+        "source": "https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U",
+        "description": "이벤트 목록 배너 A타입(필수), PNG·JPG, 200KB 이하. 배경 흰색·회색·검정 불가",
+        "dimension_str": "720×360px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "애디슨 오퍼월 목록 배너 A타입 1200×627",
+        "exact_width": 1200,
+        "exact_height": 627,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
           "jpg",
           "jpeg"
         ],
-        "text_ratio_limit": 0.25,
-        "text_ratio_level": "warning",
-        "dimension_str": "720×360px",
-        "aspect_ratio_str": "2:1"
+        "verified": true,
+        "source_type": "official_page",
+        "source_date": "2026-11-30",
+        "source": "https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U",
+        "description": "이벤트 목록 배너 A타입 1200×627, JPG, 100KB 미만",
+        "dimension_str": "1200×627px",
+        "aspect_ratio_str": ""
       },
       {
-        "name": "애디슨 오퍼월 (목록 배너 B타입 144×144)",
-        "aspect_ratio": [
-          1,
-          1
-        ],
-        "aspect_ratio_tolerance": 0.02,
+        "name": "애디슨 오퍼월 목록 배너 B타입 144×144",
         "exact_width": 144,
         "exact_height": 144,
         "max_file_size_kb": 100,
         "allowed_formats": [
-          "png",
           "jpg",
-          "jpeg"
+          "jpeg",
+          "png"
         ],
-        "text_ratio_limit": 0.2,
-        "text_ratio_level": "warning",
+        "verified": true,
+        "source_type": "official_page",
+        "source_date": "2026-11-30",
+        "source": "https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U",
+        "description": "이벤트 목록 배너 B타입(필수) 썸네일, PNG·JPG, 100KB 이내. BI는 104×104 영역 안에 상하 센터 정렬",
         "dimension_str": "144×144px",
-        "aspect_ratio_str": "1:1"
+        "aspect_ratio_str": ""
       },
       {
-        "name": "애디슨 오퍼월 (이벤트 상세 배너 720×780)",
+        "name": "애디슨 오퍼월 이벤트 상세 배너 720×780",
         "exact_width": 720,
         "exact_height": 780,
         "max_file_size_kb": 400,
         "allowed_formats": [
-          "png",
           "jpg",
-          "jpeg"
+          "jpeg",
+          "png"
         ],
-        "text_ratio_limit": 0.35,
-        "text_ratio_level": "warning",
+        "verified": true,
+        "source_type": "official_page",
+        "source_date": "2026-11-30",
+        "source": "https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U",
+        "description": "이벤트 상세 배너(필수), PNG·JPG, 400KB 이하",
         "dimension_str": "720×780px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "애디슨 오퍼월 (광고 상세 설명 720×가변)",
-        "min_width": 720,
-        "min_height": 720,
-        "max_file_size_kb": 400,
+        "name": "애디슨 오퍼월 이벤트 상세 배너 627×627",
+        "exact_width": 627,
+        "exact_height": 627,
+        "max_file_size_kb": 100,
         "allowed_formats": [
-          "png",
           "jpg",
           "jpeg"
         ],
-        "dimension_str": "최소 720×720px",
+        "verified": true,
+        "source_type": "official_page",
+        "source_date": "2026-11-30",
+        "source": "https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U",
+        "description": "이벤트 상세 배너 627×627, JPG, 100KB 미만",
+        "dimension_str": "627×627px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "애디슨 오퍼월 이벤트 상세 배너 416×548",
+        "exact_width": 416,
+        "exact_height": 548,
+        "max_file_size_kb": 400,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_page",
+        "source_date": "2026-11-30",
+        "source": "https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U",
+        "description": "이벤트 상세 배너 416×548, JPG·PNG, 400KB 이하",
+        "dimension_str": "416×548px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "애디슨 오퍼월 팝업 750×750",
+        "exact_width": 750,
+        "exact_height": 750,
+        "max_file_size_kb": 200,
+        "allowed_formats": [
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_page",
+        "source_date": "2026-11-30",
+        "source": "https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U",
+        "description": "팝업 소재, PNG, 200KB 이하. 배경색 포함(투명 처리 X), 흰색·검정 배경 불가",
+        "dimension_str": "750×750px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "애디슨 오퍼월 배너 720×160",
+        "exact_width": 720,
+        "exact_height": 160,
+        "max_file_size_kb": 200,
+        "allowed_formats": [
+          "png"
+        ],
+        "require_transparency": true,
+        "verified": true,
+        "source_type": "official_page",
+        "source_date": "2026-11-30",
+        "source": "https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U",
+        "description": "배너 소재, PNG, 200KB 이하. 배경은 투명 처리(배경색은 색상 코드로 전달)",
+        "dimension_str": "720×160px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "애디슨 오퍼월 광고 상세 설명 (가로 720, 세로 가변)",
+        "min_width": 720,
+        "min_height": 1,
+        "max_width": 720,
+        "max_height": 20000,
+        "max_file_size_kb": 400,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "unstated": [
+          "max_height"
+        ],
+        "verified": true,
+        "source_type": "official_page",
+        "source_date": "2026-11-30",
+        "source": "https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U",
+        "description": "광고 상세 설명(필요 시), 가로 720·세로 가변, PNG·JPG, 흰색(#FFFFFF) 배경만, 400KB 이하. 일반·블랙 버전 모두 제작",
+        "dimension_str": "최소 720×1px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "애디슨 오퍼월 광고 상세 설명 (가로 720, 세로 가변) 블랙 버전",
+        "min_width": 720,
+        "min_height": 1,
+        "max_width": 720,
+        "max_height": 20000,
+        "max_file_size_kb": 400,
+        "allowed_formats": [
+          "png"
+        ],
+        "require_transparency": true,
+        "unstated": [
+          "max_height"
+        ],
+        "verified": true,
+        "source_type": "official_page",
+        "source_date": "2026-11-30",
+        "source": "https://docs.google.com/presentation/d/1kNLC8kC9Ml9nP5NZENVGtQeK_nOyw2Tz4SzfK7uuC8U",
+        "description": "광고 상세 설명 블랙 버전, 가로 720·세로 가변, PNG 필수, 배경 투명, 400KB 이하",
+        "dimension_str": "최소 720×1px",
         "aspect_ratio_str": ""
       }
     ]
@@ -1605,181 +1928,696 @@
   {
     "id": "cauly",
     "name": "카울리 (Cauly)",
-    "description": "모바일 띠배너 (320×50, 320×100), 인라인 직사각형 (300×250)",
-    "official_update_date": "2026.02 공식 개정",
-    "official_source_name": "FSN 카울리 모바일 애드 네트워크 가이드",
-    "official_source_url": "https://cauly.net",
-    "revision_summary": "모바일 표준 띠배너 320×50, 320×100 및 중형 직사각형 300×250 사양 반영",
-    "last_verified_date": "2026-11-12",
+    "description": "띠배너 Type A·B, 리치미디어, 전면배너, 네이티브, 퍼포맥스, 포인트클릭",
+    "official_update_date": "CAULY Design Guide (작성일 미표기, 2026-11-27 받음)",
+    "official_source_name": "CAULY Design Guide (공식, cauly.net 광고 안내에서 제작가이드 다운로드)",
+    "official_source_url": "https://cauly.net/index.html#/home/ads/info",
+    "revision_summary": "2026-11-30 CAULY Design Guide 대조로 전면 갱신: 띠배너 Type A(JPG 80KB)·Type B, 리치미디어 배경·커버, 전면배너 720×1230, 네이티브 1200×628(80KB), 퍼포맥스 이미지 7종·네이티브 11종, 포인트클릭 5종. 문서에 없는 320×480·480×320·9:16 1080×1920 등 삭제",
+    "last_verified_date": "2026-11-30",
     "verification": {
-      "status": "unverified"
+      "status": "verified",
+      "checked_on": "2026-11-30",
+      "method": "CAULY Design Guide(PDF) 대조 (원문 다운로드: https://cauly.net/index.html#/home/ads/info)"
     },
-    "placements_count": 10,
+    "placements_count": 37,
     "placements": [
-      "카울리 (모바일 표준 띠배너 320×50)",
-      "카울리 (모바일 대형 띠배너 320×100)",
-      "카울리 (중형 직사각형 배너 300×250)",
-      "카울리 (모바일 전면 배너 3:2 640×960)",
-      "카울리 (모바일 전면 배너 9:16 720×1280)",
-      "카울리 (모바일 전면 배너 세로 320×480)",
-      "카울리 (모바일 전면 배너 가로 480×320)",
-      "카울리 (고해상도 띠배너 640×100)",
-      "카울리 (모바일 풀스크린 전면 9:16 1080×1920)",
-      "카울리 (네이티브 피드 1.91:1 1200×628)"
+      "카울리 띠배너 Type A 640×100",
+      "카울리 띠배너 Type A 640×200",
+      "카울리 띠배너 Type A 600×500",
+      "카울리 띠배너 Type A 728×98 (iPad)",
+      "카울리 띠배너 Type B 소재 이미지 222×222",
+      "카울리 띠배너 Type B 앱 아이콘 512×512",
+      "카울리 띠배너 리치미디어 배경 640×100",
+      "카울리 띠배너 리치미디어 커버 640×100",
+      "카울리 띠배너 리치미디어 배경 640×200",
+      "카울리 띠배너 리치미디어 커버 640×200",
+      "카울리 전면배너 720×1230",
+      "카울리 전면배너 리치미디어 커버 720×1230",
+      "카울리 전면배너 커스텀 프리뷰 640×960",
+      "카울리 네이티브 1200×628",
+      "카울리 퍼포맥스 이미지 320×50",
+      "카울리 퍼포맥스 이미지 320×100",
+      "카울리 퍼포맥스 이미지 300×250",
+      "카울리 퍼포맥스 이미지 640×100",
+      "카울리 퍼포맥스 이미지 640×200",
+      "카울리 퍼포맥스 이미지 600×500",
+      "카울리 퍼포맥스 이미지 720×1230",
+      "카울리 퍼포맥스 네이티브 214×214 (아이콘)",
+      "카울리 퍼포맥스 네이티브 720×720",
+      "카울리 퍼포맥스 네이티브 720×480",
+      "카울리 퍼포맥스 네이티브 1080×480",
+      "카울리 퍼포맥스 네이티브 640×200",
+      "카울리 퍼포맥스 네이티브 1200×627",
+      "카울리 퍼포맥스 네이티브 1200×628",
+      "카울리 퍼포맥스 네이티브 960×640",
+      "카울리 퍼포맥스 네이티브 1200×600",
+      "카울리 퍼포맥스 네이티브 80×80",
+      "카울리 퍼포맥스 네이티브 300×300",
+      "카울리 포인트클릭 아이콘 144×144",
+      "카울리 포인트클릭 목록배너 888×444",
+      "카울리 포인트클릭 상세배너 1080×1170",
+      "카울리 포인트클릭 전면배너 1080×2340",
+      "카울리 포인트클릭 띠배너 640×100"
     ],
     "placements_detail": [
       {
-        "name": "카울리 (모바일 표준 띠배너 320×50)",
+        "name": "카울리 띠배너 Type A 640×100",
+        "exact_width": 640,
+        "exact_height": 100,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "띠배너 Type A, JPG 80KB 미만. 640×100·640×200 모두 전달 필수, 좌우 30px 여유·그라데이션 필수",
+        "dimension_str": "640×100px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 띠배너 Type A 640×200",
+        "exact_width": 640,
+        "exact_height": 200,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "띠배너 Type A, JPG 80KB 미만. 640×100·640×200 모두 전달 필수, 좌우 30px 여유·그라데이션 필수",
+        "dimension_str": "640×200px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 띠배너 Type A 600×500",
+        "exact_width": 600,
+        "exact_height": 500,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "띠배너 Type A, JPG 80KB 미만. 640×100·640×200 모두 전달 필수, 좌우 30px 여유·그라데이션 필수",
+        "dimension_str": "600×500px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 띠배너 Type A 728×98 (iPad)",
+        "exact_width": 728,
+        "exact_height": 98,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "띠배너 Type A iPad 집행 시 추가, JPG 80KB 미만",
+        "dimension_str": "728×98px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 띠배너 Type B 소재 이미지 222×222",
+        "exact_width": 222,
+        "exact_height": 222,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "띠배너 Type B(기본형·앱설치형) 소재 이미지, 960×300으로 자동 생성. 투명 배경·#F3F3F3 유사 배경 불가. 형식·용량은 가이드에 없음",
+        "unstated": [
+          "max_file_size",
+          "allowed_formats"
+        ],
+        "dimension_str": "222×222px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 띠배너 Type B 앱 아이콘 512×512",
+        "exact_width": 512,
+        "exact_height": 512,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "띠배너 Type B 앱설치형 앱 아이콘(앱 마켓 등록 아이콘 그대로). 형식·용량은 가이드에 없음",
+        "unstated": [
+          "max_file_size",
+          "allowed_formats"
+        ],
+        "dimension_str": "512×512px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 띠배너 리치미디어 배경 640×100",
+        "exact_width": 640,
+        "exact_height": 100,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "띠배너 리치미디어(카운트다운·포커싱·슬라이딩) 배경·배너 이미지, JPG 100KB 미만",
+        "dimension_str": "640×100px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 띠배너 리치미디어 커버 640×100",
+        "exact_width": 640,
+        "exact_height": 100,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "띠배너 리치미디어(포커싱·슬라이딩) 커버 이미지, PNG 100KB 미만, 투명 크리에이티브 권장",
+        "dimension_str": "640×100px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 띠배너 리치미디어 배경 640×200",
+        "exact_width": 640,
+        "exact_height": 200,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "띠배너 리치미디어(카운트다운·포커싱·슬라이딩) 배경·배너 이미지, JPG 100KB 미만",
+        "dimension_str": "640×200px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 띠배너 리치미디어 커버 640×200",
+        "exact_width": 640,
+        "exact_height": 200,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "띠배너 리치미디어(포커싱·슬라이딩) 커버 이미지, PNG 100KB 미만, 투명 크리에이티브 권장",
+        "dimension_str": "640×200px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 전면배너 720×1230",
+        "exact_width": 720,
+        "exact_height": 1230,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "전면배너 이미지·리치미디어(동영상·카운트다운·포커싱·슬라이딩) 배경, JPG 100KB 미만. 우측 상단 90×90(동영상은 160×80) 여백",
+        "dimension_str": "720×1230px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 전면배너 리치미디어 커버 720×1230",
+        "exact_width": 720,
+        "exact_height": 1230,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "전면배너 리치미디어(포커싱·슬라이딩) 커버 이미지, PNG 100KB 미만",
+        "dimension_str": "720×1230px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 전면배너 커스텀 프리뷰 640×960",
+        "exact_width": 640,
+        "exact_height": 960,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "전면배너 리치미디어 커스텀의 이미지 컷, JPG 컷당 80KB 미만, 최대 3컷",
+        "dimension_str": "640×960px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 네이티브 1200×628",
+        "exact_width": 1200,
+        "exact_height": 628,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "네이티브 이미지 필수 전달, JPG 80KB 미만. 1200×627·1200×600으로 자동 크롭되니 상·하단 40px에 주요 그래픽 배치 지양",
+        "dimension_str": "1200×628px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 이미지 320×50",
         "exact_width": 320,
         "exact_height": 50,
         "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
-          "jpeg",
-          "png",
-          "gif"
+          "jpeg"
         ],
-        "description": "카울리 모바일 앱 상하단 기본 띠배너 규격",
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 이미지, JPG 100KB 미만",
         "dimension_str": "320×50px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "카울리 (모바일 대형 띠배너 320×100)",
+        "name": "카울리 퍼포맥스 이미지 320×100",
         "exact_width": 320,
         "exact_height": 100,
-        "max_file_size_kb": 150,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
-          "jpeg",
-          "png",
-          "gif"
+          "jpeg"
         ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 이미지, JPG 100KB 미만",
         "dimension_str": "320×100px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "카울리 (중형 직사각형 배너 300×250)",
+        "name": "카울리 퍼포맥스 이미지 300×250",
         "exact_width": 300,
         "exact_height": 250,
-        "max_file_size_kb": 150,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
-          "jpeg",
-          "png",
-          "gif"
+          "jpeg"
         ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 이미지, JPG 100KB 미만",
         "dimension_str": "300×250px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "카울리 (모바일 전면 배너 3:2 640×960)",
-        "exact_width": 640,
-        "exact_height": 960,
-        "max_file_size_kb": 300,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png"
-        ],
-        "description": "카울리 모바일 풀스크린 전면 인터스티셜 배너 (640×960)",
-        "dimension_str": "640×960px",
-        "aspect_ratio_str": ""
-      },
-      {
-        "name": "카울리 (모바일 전면 배너 9:16 720×1280)",
-        "exact_width": 720,
-        "exact_height": 1280,
-        "max_file_size_kb": 500,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png"
-        ],
-        "description": "카울리 고해상도 9:16 전면 배너 (720×1280)",
-        "dimension_str": "720×1280px",
-        "aspect_ratio_str": ""
-      },
-      {
-        "name": "카울리 (모바일 전면 배너 세로 320×480)",
-        "exact_width": 320,
-        "exact_height": 480,
-        "max_file_size_kb": 200,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png",
-          "gif"
-        ],
-        "dimension_str": "320×480px",
-        "aspect_ratio_str": ""
-      },
-      {
-        "name": "카울리 (모바일 전면 배너 가로 480×320)",
-        "exact_width": 480,
-        "exact_height": 320,
-        "max_file_size_kb": 200,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png",
-          "gif"
-        ],
-        "dimension_str": "480×320px",
-        "aspect_ratio_str": ""
-      },
-      {
-        "name": "카울리 (고해상도 띠배너 640×100)",
+        "name": "카울리 퍼포맥스 이미지 640×100",
         "exact_width": 640,
         "exact_height": 100,
-        "max_file_size_kb": 150,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
-          "jpeg",
-          "png",
-          "gif"
+          "jpeg"
         ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 이미지, JPG 100KB 미만",
         "dimension_str": "640×100px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "카울리 (모바일 풀스크린 전면 9:16 1080×1920)",
-        "aspect_ratio": [
-          9,
-          16
-        ],
-        "aspect_ratio_tolerance": 0.02,
-        "recommended_width": 1080,
-        "recommended_height": 1920,
-        "min_width": 720,
-        "min_height": 1280,
-        "max_file_size_kb": 1024,
+        "name": "카울리 퍼포맥스 이미지 640×200",
+        "exact_width": 640,
+        "exact_height": 200,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
-          "jpeg",
-          "png"
+          "jpeg"
         ],
-        "dimension_str": "권장 1080×1920px",
-        "aspect_ratio_str": "9:16"
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 이미지, JPG 100KB 미만",
+        "dimension_str": "640×200px",
+        "aspect_ratio_str": ""
       },
       {
-        "name": "카울리 (네이티브 피드 1.91:1 1200×628)",
-        "aspect_ratio": [
-          1.91,
-          1
+        "name": "카울리 퍼포맥스 이미지 600×500",
+        "exact_width": 600,
+        "exact_height": 500,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
         ],
-        "aspect_ratio_tolerance": 0.02,
-        "recommended_width": 1200,
-        "recommended_height": 628,
-        "min_width": 600,
-        "min_height": 314,
-        "max_file_size_kb": 1024,
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 이미지, JPG 100KB 미만",
+        "dimension_str": "600×500px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 이미지 720×1230",
+        "exact_width": 720,
+        "exact_height": 1230,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 이미지, JPG 100KB 미만",
+        "dimension_str": "720×1230px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 네이티브 214×214 (아이콘)",
+        "exact_width": 214,
+        "exact_height": 214,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장",
+        "dimension_str": "214×214px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 네이티브 720×720",
+        "exact_width": 720,
+        "exact_height": 720,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장",
+        "dimension_str": "720×720px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 네이티브 720×480",
+        "exact_width": 720,
+        "exact_height": 480,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장",
+        "dimension_str": "720×480px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 네이티브 1080×480",
+        "exact_width": 1080,
+        "exact_height": 480,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장",
+        "dimension_str": "1080×480px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 네이티브 640×200",
+        "exact_width": 640,
+        "exact_height": 200,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장",
+        "dimension_str": "640×200px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 네이티브 1200×627",
+        "exact_width": 1200,
+        "exact_height": 627,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장",
+        "dimension_str": "1200×627px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 네이티브 1200×628",
+        "exact_width": 1200,
+        "exact_height": 628,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장",
+        "dimension_str": "1200×628px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 네이티브 960×640",
+        "exact_width": 960,
+        "exact_height": 640,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장",
+        "dimension_str": "960×640px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 네이티브 1200×600",
+        "exact_width": 1200,
+        "exact_height": 600,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장",
+        "dimension_str": "1200×600px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 네이티브 80×80",
+        "exact_width": 80,
+        "exact_height": 80,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장",
+        "dimension_str": "80×80px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 퍼포맥스 네이티브 300×300",
+        "exact_width": 300,
+        "exact_height": 300,
+        "max_file_size_kb": 80,
+        "allowed_formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "퍼포맥스 네이티브, JPG 80KB 미만. 가능한 모든 사이즈 전달 권장",
+        "dimension_str": "300×300px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 포인트클릭 아이콘 144×144",
+        "exact_width": 144,
+        "exact_height": 144,
+        "max_file_size_kb": 100,
         "allowed_formats": [
           "jpg",
           "jpeg",
           "png"
         ],
-        "dimension_str": "권장 1200×628px",
-        "aspect_ratio_str": "1.91:1"
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "포인트클릭 아이콘, JPG 또는 PNG 100KB 미만 (전달 필수)",
+        "dimension_str": "144×144px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 포인트클릭 목록배너 888×444",
+        "exact_width": 888,
+        "exact_height": 444,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "포인트클릭 목록배너, JPG 또는 PNG 100KB 미만 (전달 필수)",
+        "dimension_str": "888×444px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 포인트클릭 상세배너 1080×1170",
+        "exact_width": 1080,
+        "exact_height": 1170,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "포인트클릭 상세배너, JPG 또는 PNG 100KB 미만",
+        "dimension_str": "1080×1170px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 포인트클릭 전면배너 1080×2340",
+        "exact_width": 1080,
+        "exact_height": 2340,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "포인트클릭 전면배너, JPG 또는 PNG 100KB 미만",
+        "dimension_str": "1080×2340px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "카울리 포인트클릭 띠배너 640×100",
+        "exact_width": 640,
+        "exact_height": 100,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2026-11-27",
+        "source": "https://cauly.net/index.html#/home/ads/info",
+        "description": "포인트클릭 띠배너, JPG 또는 PNG 100KB 미만 (CPC 진행 시 전달 필수)",
+        "dimension_str": "640×100px",
+        "aspect_ratio_str": ""
       }
     ]
   },
@@ -9390,66 +10228,31 @@
   {
     "id": "tnk",
     "name": "티엔케이팩토리 (TNK Factory)",
-    "description": "TNK 가로형 배너, 세로형 배너, 정방형 배너, 띠배너, 아이콘",
-    "official_update_date": "2026.03 공식 개정",
-    "official_source_name": "TNK Factory 공식 광고소재 제작 가이드",
-    "official_source_url": "https://tnkfactory.com",
-    "revision_summary": "세로형(640×1320, 640×960), 가로형(1200×627, 960×640), 정방형(627×627), 띠배너(640×100, 640×200), 아이콘(300×300) 및 100KB 한도 반영",
-    "last_verified_date": "2026-11-12",
+    "description": "세로형·가로형·정사각형·아이콘·배너형 (jpg/png 100KB)",
+    "official_update_date": "2025-12 (TNK 광고소재 가이드)",
+    "official_source_name": "TNK 광고소재 가이드 2025.12 (공식, tnkfactory.com 디스플레이 광고 페이지에서 디자인 가이드 다운로드)",
+    "official_source_url": "https://tnkfactory.com/tnk/ko/tnk.home.main?action=display",
+    "revision_summary": "2026-11-30 TNK 광고소재 가이드(2025.12) 대조로 전면 갱신: 세로형 640×1320·640×960, 가로형 1200×627·960×640, 정사각형 627×627, 아이콘 300×300, 배너 640×100·640×200, 전부 jpg/png 100KB. 문서에 없는 1200×628·320×50·320×100·300×250·9:16 삭제",
+    "last_verified_date": "2026-11-30",
     "verification": {
-      "status": "unverified"
+      "status": "verified",
+      "checked_on": "2026-11-30",
+      "method": "TNK 광고소재 가이드 2025.12(PDF) 대조 (원문 다운로드: https://tnkfactory.com/tnk/ko/tnk.home.main?action=display)"
     },
-    "placements_count": 13,
+    "placements_count": 8,
     "placements": [
-      "TNK (가로형 배너 1.91:1 1200×627)",
-      "TNK (가로형 배너 960×640)",
-      "TNK (세로형 전면 배너 640×1320)",
-      "TNK (세로형 배너 640×960)",
-      "TNK (정사각형 배너 1:1 627×627)",
-      "TNK (모바일 띠배너 640×100)",
-      "TNK (모바일 띠배너 640×200)",
-      "TNK (앱 아이콘 1:1 300×300)",
-      "TNK (모바일 띠배너 320×50)",
-      "TNK (모바일 대형 띠배너 320×100)",
-      "TNK (중형 배너 MREC 300×250)",
-      "TNK (가로형 배너 1.91:1 1200×628)",
-      "TNK (모바일 풀스크린 9:16 1080×1920)"
+      "TNK 세로형 640×1320 (대표)",
+      "TNK 세로형 640×960",
+      "TNK 가로형 1200×627 (대표)",
+      "TNK 가로형 960×640",
+      "TNK 정사각형 627×627",
+      "TNK 아이콘형 300×300",
+      "TNK 배너형 640×100",
+      "TNK 배너형 640×200"
     ],
     "placements_detail": [
       {
-        "name": "TNK (가로형 배너 1.91:1 1200×627)",
-        "aspect_ratio": [
-          1.91,
-          1
-        ],
-        "aspect_ratio_tolerance": 0.02,
-        "exact_width": 1200,
-        "exact_height": 627,
-        "max_file_size_kb": 100,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png"
-        ],
-        "description": "TNK 공식 가로형 대표 배너 (좌우 150px 여백 권장, 최대 100KB)",
-        "dimension_str": "1200×627px",
-        "aspect_ratio_str": "1.91:1"
-      },
-      {
-        "name": "TNK (가로형 배너 960×640)",
-        "exact_width": 960,
-        "exact_height": 640,
-        "max_file_size_kb": 100,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png"
-        ],
-        "dimension_str": "960×640px",
-        "aspect_ratio_str": ""
-      },
-      {
-        "name": "TNK (세로형 전면 배너 640×1320)",
+        "name": "TNK 세로형 640×1320 (대표)",
         "exact_width": 640,
         "exact_height": 1320,
         "max_file_size_kb": 100,
@@ -9458,12 +10261,16 @@
           "jpeg",
           "png"
         ],
-        "description": "TNK 공식 세로형 전면 배너 (상하 180px 여백 권장, 최대 100KB)",
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-12-01",
+        "source": "https://tnkfactory.com/tnk/ko/tnk.home.main?action=display",
+        "description": "세로형 대표 소재. 상·하단 180px에는 캐릭터·버튼·텍스트·로고 배치 불가. 100KB 이하 (가이드 공통: jpg/png, 100KB 이하)",
         "dimension_str": "640×1320px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "TNK (세로형 배너 640×960)",
+        "name": "TNK 세로형 640×960",
         "exact_width": 640,
         "exact_height": 960,
         "max_file_size_kb": 100,
@@ -9472,11 +10279,52 @@
           "jpeg",
           "png"
         ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-12-01",
+        "source": "https://tnkfactory.com/tnk/ko/tnk.home.main?action=display",
+        "description": "세로형 소재. 100KB 이하 (가이드 공통: jpg/png, 100KB 이하)",
         "dimension_str": "640×960px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "TNK (정사각형 배너 1:1 627×627)",
+        "name": "TNK 가로형 1200×627 (대표)",
+        "exact_width": 1200,
+        "exact_height": 627,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-12-01",
+        "source": "https://tnkfactory.com/tnk/ko/tnk.home.main?action=display",
+        "description": "가로형 대표 소재(보상형은 대표 소재만 전달). 좌·우 150px은 잘릴 수 있음. 100KB 이하 (가이드 공통: jpg/png, 100KB 이하)",
+        "dimension_str": "1200×627px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "TNK 가로형 960×640",
+        "exact_width": 960,
+        "exact_height": 640,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-12-01",
+        "source": "https://tnkfactory.com/tnk/ko/tnk.home.main?action=display",
+        "description": "가로형 소재. 100KB 이하 (가이드 공통: jpg/png, 100KB 이하)",
+        "dimension_str": "960×640px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "TNK 정사각형 627×627",
         "exact_width": 627,
         "exact_height": 627,
         "max_file_size_kb": 100,
@@ -9485,11 +10333,34 @@
           "jpeg",
           "png"
         ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-12-01",
+        "source": "https://tnkfactory.com/tnk/ko/tnk.home.main?action=display",
+        "description": "정사각형 소재, PNG 권장. 100KB 이하 (가이드 공통: jpg/png, 100KB 이하)",
         "dimension_str": "627×627px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "TNK (모바일 띠배너 640×100)",
+        "name": "TNK 아이콘형 300×300",
+        "exact_width": 300,
+        "exact_height": 300,
+        "max_file_size_kb": 100,
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-12-01",
+        "source": "https://tnkfactory.com/tnk/ko/tnk.home.main?action=display",
+        "description": "아이콘 소재, PNG 권장. 동영상 하단 절반 지면의 아이콘도 같은 규격. 100KB 이하 (가이드 공통: jpg/png, 100KB 이하)",
+        "dimension_str": "300×300px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "TNK 배너형 640×100",
         "exact_width": 640,
         "exact_height": 100,
         "max_file_size_kb": 100,
@@ -9498,11 +10369,16 @@
           "jpeg",
           "png"
         ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-12-01",
+        "source": "https://tnkfactory.com/tnk/ko/tnk.home.main?action=display",
+        "description": "배너형(일반형·앱다운로드형 택1), 640×100과 640×200 모두 제작. 100KB 이하 (가이드 공통: jpg/png, 100KB 이하)",
         "dimension_str": "640×100px",
         "aspect_ratio_str": ""
       },
       {
-        "name": "TNK (모바일 띠배너 640×200)",
+        "name": "TNK 배너형 640×200",
         "exact_width": 640,
         "exact_height": 200,
         "max_file_size_kb": 100,
@@ -9511,101 +10387,13 @@
           "jpeg",
           "png"
         ],
+        "verified": true,
+        "source_type": "official_document",
+        "source_date": "2025-12-01",
+        "source": "https://tnkfactory.com/tnk/ko/tnk.home.main?action=display",
+        "description": "배너형(일반형·앱다운로드형 택1), 640×100과 640×200 모두 제작. 100KB 이하 (가이드 공통: jpg/png, 100KB 이하)",
         "dimension_str": "640×200px",
         "aspect_ratio_str": ""
-      },
-      {
-        "name": "TNK (앱 아이콘 1:1 300×300)",
-        "exact_width": 300,
-        "exact_height": 300,
-        "max_file_size_kb": 100,
-        "allowed_formats": [
-          "png",
-          "jpg",
-          "jpeg"
-        ],
-        "dimension_str": "300×300px",
-        "aspect_ratio_str": ""
-      },
-      {
-        "name": "TNK (모바일 띠배너 320×50)",
-        "exact_width": 320,
-        "exact_height": 50,
-        "max_file_size_kb": 100,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png",
-          "gif"
-        ],
-        "dimension_str": "320×50px",
-        "aspect_ratio_str": ""
-      },
-      {
-        "name": "TNK (모바일 대형 띠배너 320×100)",
-        "exact_width": 320,
-        "exact_height": 100,
-        "max_file_size_kb": 100,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png",
-          "gif"
-        ],
-        "dimension_str": "320×100px",
-        "aspect_ratio_str": ""
-      },
-      {
-        "name": "TNK (중형 배너 MREC 300×250)",
-        "exact_width": 300,
-        "exact_height": 250,
-        "max_file_size_kb": 150,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png",
-          "gif"
-        ],
-        "dimension_str": "300×250px",
-        "aspect_ratio_str": ""
-      },
-      {
-        "name": "TNK (가로형 배너 1.91:1 1200×628)",
-        "aspect_ratio": [
-          1.91,
-          1
-        ],
-        "aspect_ratio_tolerance": 0.02,
-        "exact_width": 1200,
-        "exact_height": 628,
-        "max_file_size_kb": 200,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png"
-        ],
-        "dimension_str": "1200×628px",
-        "aspect_ratio_str": "1.91:1"
-      },
-      {
-        "name": "TNK (모바일 풀스크린 9:16 1080×1920)",
-        "aspect_ratio": [
-          9,
-          16
-        ],
-        "aspect_ratio_tolerance": 0.02,
-        "recommended_width": 1080,
-        "recommended_height": 1920,
-        "min_width": 720,
-        "min_height": 1280,
-        "max_file_size_kb": 500,
-        "allowed_formats": [
-          "jpg",
-          "jpeg",
-          "png"
-        ],
-        "dimension_str": "권장 1080×1920px",
-        "aspect_ratio_str": "9:16"
       }
     ]
   },
