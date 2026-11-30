@@ -236,3 +236,17 @@ placements:
   - gif
   needs_confirmation: true
   description: ' [매체 확인 중: Appier 공개 크리에이티브 사양 문서를 찾지 못함, 계정 담당자 사양서 필요]'
+- name: Appier 모바일 배너 320×250
+  exact_width: 320
+  exact_height: 250
+  unstated:
+  - max_file_size
+  allowed_formats:
+  - jpg
+  - jpeg
+  - png
+  description: 'Appier 제공 공식 가이드(2026-11-25)로 확인. 사용자 제보 #9에 첨부된 문서를 운영자가 Appier 자료로 확인(2026-11-30). 문서는 비공개 보관이라 인용하지 않음. 최대 용량은 문서에 없음.'
+  verified: true
+  source_type: media_confirmed
+  source_date: '2026-11-30'
+  source: Appier 제공 공식 가이드 (2026-11-25, 제보 #9 첨부, 비공개 보관)

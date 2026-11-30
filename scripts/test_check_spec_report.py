@@ -15,7 +15,7 @@ TODAY = dt.date(2026, 11, 26)
 
 
 def body(**kw):
-    r = dict(platformId="appier", placementName="모바일 배너", width=320, height=250, maxKb=150,
+    r = dict(platformId="appier", placementName="모바일 배너", width=640, height=360, maxKb=150,
              formats=["jpg", "png"], transparent=False, guideUrl="https://www.appier.com/creative-specs")
     r.update(kw)
     return f"표\n<!-- acv-spec-report\n{json.dumps(r, ensure_ascii=False)}\n-->"
@@ -83,25 +83,25 @@ class CheckSpecReportTest(unittest.TestCase):
 
     def test_found_on_official_page(self):
         res, comment = self.run_case(body(), page(
-            "<table><tr><td>Mobile banner</td><td>320 × 250 px</td><td>JPG, PNG</td><td>max 150KB</td></tr></table>"))
+            "<table><tr><td>Mobile banner</td><td>640 × 360 px</td><td>JPG, PNG</td><td>max 150KB</td></tr></table>"))
         self.assertEqual(res["status"], "verified")
         self.assertTrue(res["branch_ready"])
         p = self.added()
-        self.assertEqual((p["exact_width"], p["exact_height"], p["max_file_size_kb"]), (320, 250, 150))
+        self.assertEqual((p["exact_width"], p["exact_height"], p["max_file_size_kb"]), (640, 360, 150))
         self.assertEqual(p["source_type"], "official_page")
         self.assertNotIn("needs_confirmation", p)
-        self.assertIn("320 x 250", comment)
+        self.assertIn("640 x 360", comment)
         self.assertIn("Closes #101", (self.out / "pr_body.md").read_text(encoding="utf-8"))
 
     def test_old_pdf_is_added_as_needing_confirmation(self):
-        res, _ = self.run_case(body(), pdf("Banner 320x250 PNG JPG 150KB - 2023.01.05"))
+        res, _ = self.run_case(body(), pdf("Banner 640x360 PNG JPG 150KB - 2023.01.05"))
         self.assertEqual(res["status"], "stale")
         p = self.added()
         self.assertTrue(p["needs_confirmation"])
         self.assertEqual(p["source_date"], "2023-01-05")
 
     def test_values_not_in_the_guide_are_left_out(self):
-        res, comment = self.run_case(body(maxKb=999, transparent=True), page("<p>Banner 320x250 JPG</p>"))
+        res, comment = self.run_case(body(maxKb=999, transparent=True), page("<p>Banner 640x360 JPG</p>"))
         self.assertEqual(res["status"], "verified")
         p = self.added()
         self.assertNotIn("max_file_size_kb", p)
@@ -122,7 +122,7 @@ class CheckSpecReportTest(unittest.TestCase):
     def test_tampered_or_missing_data_block(self):
         self.assertEqual(self.run_case("no block", page("x"))[0]["status"], "invalid")
         self.assertEqual(self.run_case(body(guideUrl="https://blog.naver.com/x"), page("x"))[0]["status"], "invalid")
-        self.assertEqual(self.run_case(body(width="320"), page("x"))[0]["status"], "invalid")
+        self.assertEqual(self.run_case(body(width="640"), page("x"))[0]["status"], "invalid")
 
     def test_unreachable_guide(self):
         def boom(pid, url):
@@ -145,7 +145,7 @@ class CheckSpecReportTest(unittest.TestCase):
         return pdf(text)(None, None)[0]
 
     def test_attachment_only_pdf_is_added_but_never_verified(self):
-        res, comment = self.run_att(body(guideUrl="", attachment=self.ATT), self.pdf_data("Mobile banner 320x250 JPG PNG 150KB"))
+        res, comment = self.run_att(body(guideUrl="", attachment=self.ATT), self.pdf_data("Mobile banner 640x360 JPG PNG 150KB"))
         self.assertEqual(res["status"], "attachment")
         self.assertTrue(res["branch_ready"])
         p = self.added()
@@ -159,7 +159,7 @@ class CheckSpecReportTest(unittest.TestCase):
         att = dict(self.ATT, name="ClientX_Confidential_Audit_2026.pdf")
         res, comment = self.run_att(
             body(guideUrl="", attachment=att),
-            self.pdf_data("ClientX secret plan - Mobile banner 320x250 JPG PNG 150KB"),
+            self.pdf_data("ClientX secret plan - Mobile banner 640x360 JPG PNG 150KB"),
         )
         self.assertEqual(res["status"], "attachment")
         pr = (self.out / "pr_body.md").read_text(encoding="utf-8")
@@ -173,7 +173,7 @@ class CheckSpecReportTest(unittest.TestCase):
 
     def test_recheck_comment_from_a_duplicate_report_is_read_like_an_issue(self):
         import json as _json
-        report = dict(platformId="appier", placementName="모바일 배너", width=320, height=250,
+        report = dict(platformId="appier", placementName="모바일 배너", width=640, height=360,
                       formats=["jpg", "png"], transparent=False, guideUrl="", attachment=self.ATT)
         comment_body = (
             "같은 규격이 한 번 더 제보됐습니다. 가이드 주소: (없음)\n"
@@ -181,11 +181,11 @@ class CheckSpecReportTest(unittest.TestCase):
             "이 첨부로 자동 점검을 다시 실행합니다.\n\n<!-- acv-spec-report\n"
             + _json.dumps(report, ensure_ascii=False) + "\n-->"
         )
-        res, _ = self.run_att(comment_body, self.pdf_data("Mobile banner 320x250 JPG PNG"))
+        res, _ = self.run_att(comment_body, self.pdf_data("Mobile banner 640x360 JPG PNG"))
         self.assertEqual(res["status"], "attachment")
 
     def test_official_url_without_the_size_falls_back_to_the_attachment(self):
-        res, _ = self.run_att(body(attachment=self.ATT), self.pdf_data("Banner 320 x 250"), fetcher=page("<p>nothing here</p>"))
+        res, _ = self.run_att(body(attachment=self.ATT), self.pdf_data("Banner 640 x 360"), fetcher=page("<p>nothing here</p>"))
         self.assertEqual(res["status"], "attachment")
 
     def test_image_attachments_go_to_a_person(self):
