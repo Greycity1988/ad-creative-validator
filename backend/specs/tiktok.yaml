@@ -202,3 +202,17 @@ placements:
   source_date: '2026-11-30'
   source: https://ads.tiktok.com/resources/help/article/specifications-for-pangle-ad-assets
   description: TikTok Ad Network 전용 배너 640×100, JPG·JPEG·PNG, 100MB
+- name: 틱톡 인터랙티브 애드온 (750×421)
+  exact_width: 750
+  exact_height: 421
+  unstated:
+  - max_file_size
+  allowed_formats:
+  - jpg
+  - jpeg
+  - png
+  description: '사용자 제보 #30 자동 확인: 공식 페이지에서 "레이 크기에 맞게 이미지를 자르고 크기를 조정할 수 있습니다. 최종적으로 표시되는 크기는 750픽셀 x 421픽셀입니다. 디스플레이 카드에 투명한 디자인 자산은 사용하지 마세요. 카드의 중앙을 투명하" 확인.'
+  verified: true
+  source_type: official_page
+  source_date: '2026-12-01'
+  source: https://ads.tiktok.com/resources/help/article/tiktok-interactive-add-on-display-card-auction-reach-frequency?lang=ko

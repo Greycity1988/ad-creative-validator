@@ -10073,7 +10073,7 @@
       "checked_on": "2026-11-30",
       "method": "ads.tiktok.com 이미지 광고 사양·Ad Network 소재 사양(둘 다 Last updated 2026-09) 원문 대조. 고객센터가 자동 브라우저를 막아 원문 인용 도구로 확인"
     },
-    "placements_count": 10,
+    "placements_count": 11,
     "placements": [
       "틱톡 인피드 세로형 (9:16)",
       "틱톡 정사각형 (1:1)",
@@ -10084,7 +10084,8 @@
       "틱톡 Ad Network 세로형 (720×1280)",
       "틱톡 Ad Network 전용 배너 (600×500)",
       "틱톡 Ad Network 전용 배너 (640×200)",
-      "틱톡 Ad Network 전용 배너 (640×100)"
+      "틱톡 Ad Network 전용 배너 (640×100)",
+      "틱톡 인터랙티브 애드온 (750×421)"
     ],
     "placements_detail": [
       {
@@ -10344,6 +10345,26 @@
         "source": "https://ads.tiktok.com/resources/help/article/specifications-for-pangle-ad-assets",
         "description": "TikTok Ad Network 전용 배너 640×100, JPG·JPEG·PNG, 100MB",
         "dimension_str": "640×100px",
+        "aspect_ratio_str": ""
+      },
+      {
+        "name": "틱톡 인터랙티브 애드온 (750×421)",
+        "exact_width": 750,
+        "exact_height": 421,
+        "unstated": [
+          "max_file_size"
+        ],
+        "allowed_formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "description": "사용자 제보 #30 자동 확인: 공식 페이지에서 \"레이 크기에 맞게 이미지를 자르고 크기를 조정할 수 있습니다. 최종적으로 표시되는 크기는 750픽셀 x 421픽셀입니다. 디스플레이 카드에 투명한 디자인 자산은 사용하지 마세요. 카드의 중앙을 투명하\" 확인.",
+        "verified": true,
+        "source_type": "official_page",
+        "source_date": "2026-12-01",
+        "source": "https://ads.tiktok.com/resources/help/article/tiktok-interactive-add-on-display-card-auction-reach-frequency?lang=ko",
+        "dimension_str": "750×421px",
         "aspect_ratio_str": ""
       }
     ]
