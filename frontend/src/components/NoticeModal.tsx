@@ -32,7 +32,7 @@ export function shouldShowNotice(now: number, hiddenUntil: number, showUntil = N
 
 const CHANGES: Array<{ title: string; items: string[] }> = [
   {
-    title: '공식 규격 대폭 갱신 (429 → 513개 지면)',
+    title: '공식 규격 대폭 갱신 (429 → 514개 지면)',
     items: [
       '매체가 제공한 가이드로 전면 갱신: Appier, 에이스트레이더, TNK, 카울리, 애디슨 오퍼월(네이버페이·네이버웹툰 쿠키오븐 포함), 원스토어',
       '공식 가이드 재대조: 카카오 비즈보드 익스팬더블·애드뷰 이미지 11종 추가, 크리테오 35종, Google Ads, 링크드인, META, 스포티파이, 타불라, 틱톡, 토스, 당근',
