@@ -93,11 +93,17 @@ def test_schema_and_dimensions():
                 if not p.get("source_date"):
                     errors.append(f"{yf.name} - '{name}': verified placement needs source_date")
                 elif p.get("source_type") == "official_document" and not p.get("needs_confirmation"):
-                    # A document older than a year may be outdated (Naver's 2023 timeboard guide was): confirm first
+                    # A document older than a year may be outdated (Naver's 2023 timeboard guide was): confirm first.
+                    # latest_confirmed: the day someone checked that this edition is still the newest the publisher
+                    # offers; the year counts from then (a publisher may keep one guide for longer than a year).
                     from datetime import date
-                    age = (date.today() - date.fromisoformat(str(p["source_date"])[:10])).days
+                    doc = date.fromisoformat(str(p["source_date"])[:10])
+                    checked = p.get("latest_confirmed")
+                    since = max(doc, date.fromisoformat(str(checked)[:10])) if checked else doc
+                    age = (date.today() - since).days
                     if age > 365:
-                        errors.append(f"{yf.name} - '{name}': source document is {age} days old; set needs_confirmation or confirm with the publisher")
+                        what = "latest-edition check" if checked else "source document"
+                        errors.append(f"{yf.name} - '{name}': {what} is {age} days old; set needs_confirmation or confirm with the publisher")
                 
             # Safe zone check if exists
             sz = p.get("safe_zone")
