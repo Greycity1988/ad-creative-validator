@@ -3,8 +3,8 @@ platform_id: tiktok
 official_update_date: TikTok 비즈니스 고객센터 2026-09 수정본
 official_source_name: TikTok Ad Network 광고 소재 사양 (공식 고객센터)
 official_source_url: https://ads.tiktok.com/resources/help/article/specifications-for-pangle-ad-assets
-revision_summary: '2026-11-15 공식 고객센터(2026-09 수정) 대조. 최대 100MB, JPG·JPEG·PNG. Ad Network 전용 배너를 공식 3종으로 교체(기존 320×50·300×250·728×90·320×480·480×320은 공식 목록에 없음). 브랜드 테이크오버는 매체 확인 중 2026-11-30 재대조: Ad Network 사양(Last updated 2026-09) 그대로, 등록 규격 일치'
-last_verified_date: '2026-11-30'
+revision_summary: '2026-11-15 공식 고객센터(2026-09 수정) 대조. 최대 100MB, JPG·JPEG·PNG. Ad Network 전용 배너를 공식 3종으로 교체(기존 320×50·300×250·728×90·320×480·480×320은 공식 목록에 없음). 브랜드 테이크오버는 매체 확인 중 2026-11-30 재대조: Ad Network 사양(Last updated 2026-09) 그대로, 등록 규격 일치 2026-12-02 제보 #30: 인터랙티브 애드온 디스플레이 카드(16:9, 권장 1920×1080, 노출 750×421) 추가'
+last_verified_date: '2026-12-02'
 description: 이미지 광고 9:16·1:1·16:9, TikTok Ad Network 이미지 1200×628·640×640·720×1280, 전용 배너 600×500·640×200·640×100
 verification:
   status: partial
@@ -202,3 +202,22 @@ placements:
   source_date: '2026-11-30'
   source: https://ads.tiktok.com/resources/help/article/specifications-for-pangle-ad-assets
   description: TikTok Ad Network 전용 배너 640×100, JPG·JPEG·PNG, 100MB
+- name: 틱톡 인터랙티브 애드온 디스플레이 카드 (16:9, 노출 750×421)
+  aspect_ratio:
+  - 16
+  - 9
+  aspect_ratio_tolerance: 0.01
+  recommended_width: 1920
+  recommended_height: 1080
+  allowed_formats:
+  - jpg
+  - jpeg
+  - png
+  unstated:
+  - max_file_size
+  - min_size
+  verified: true
+  source_type: official_page
+  source_date: '2026-12-02'
+  source: https://ads.tiktok.com/resources/help/article/tiktok-interactive-add-on-display-card-auction-reach-frequency?lang=ko
+  description: '인피드 동영상 광고 안의 디스플레이 카드(경매·도달 및 빈도). JPG·JPEG·PNG, 파일 크기 제한 없음. 권장 업로드 1920×1080, 어떤 크기든 올린 뒤 플랫폼 도구로 잘라 최종 750×421로 노출. 카드 가운데는 투명하면 안 됨(테두리는 투명 가능). 사용자 제보 #30, 공식 페이지(2025-07 업데이트)로 확인'

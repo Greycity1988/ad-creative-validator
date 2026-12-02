@@ -124,6 +124,15 @@ class MonitorTest(unittest.TestCase):
         self.run_monitor(update=True)
         self.assertIn("a", json.loads(m.SNAPSHOT_FILE.read_text()))
 
+    def test_documents_close_to_12_months_are_listed(self):
+        from datetime import date
+        self.spec("a", "", "placements:\n"
+                  "- {name: old, source_type: official_document, verified: true, source_date: '2025-12-20'}\n"
+                  "- {name: new, source_type: official_document, verified: true, source_date: '2026-11-01'}\n"
+                  "- {name: waiting, source_type: official_document, verified: true, needs_confirmation: true, source_date: '2025-01-01'}\n")
+        got = m.expiring_documents(today=date(2026, 12, 2))
+        self.assertEqual([(e["source_date"], e["placements"], e["days_left"]) for e in got], [("2025-12-20", 1, 18)])
+
 
 if __name__ == "__main__":
     unittest.main()

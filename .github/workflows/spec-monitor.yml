@@ -47,7 +47,8 @@ jobs:
             const data = JSON.parse(fs.readFileSync('backend/data/detected_changes.json', 'utf8'));
             const unchecked = data.unchecked || [];
             const noBaseline = data.no_baseline || [];
-            if (data.changes_count === 0 && unchecked.length === 0 && noBaseline.length === 0) {
+            const expiring = data.expiring || [];
+            if (data.changes_count === 0 && unchecked.length === 0 && noBaseline.length === 0 && expiring.length === 0) {
               core.info('No changes, every page checked.');
               return;
             }
@@ -67,6 +68,11 @@ jobs:
             body += noBaseline.length ? noBaseline.map(u => `- ${u.name}: ${u.url} — ${u.message}`).join('\n') : '- 없음';
             body += `\n\n### 점검하지 못한 페이지 (${unchecked.length})\n`;
             body += unchecked.length ? unchecked.map(u => `- ${u.name}: ${u.url || ''} — ${u.message}`).join('\n') : '- 없음';
+            body += `\n\n### 곧 12개월이 되는 공식 문서 (${expiring.length})\n`;
+            body += expiring.length
+              ? expiring.map(e => `- ${e.name}: ${e.source_date} 문서, 지면 ${e.placements}개 — ${e.days_left > 0 ? `${e.days_left}일 남음` : '12개월 지남'}`).join('\n')
+                + '\n\n매체에 최신 문서를 확인하거나, 해당 지면에 `needs_confirmation: true` 를 넣어야 규격 검사(`verify_specs.py`)가 실패하지 않습니다.'
+              : '- 없음';
             body += `\n\n### 감시 제외 (${excluded.length})\n`;
             body += excluded.length ? excluded.map(u => `- ${u.name} — ${u.message}`).join('\n') : '- 없음';
             body += `\n\n바뀐 페이지는 규격을 확인해 \`backend/specs/*.yaml\` 을 고친 뒤 기준을 갱신합니다 (Actions → Spec monitor → Run workflow → update_baseline, 열린 PR을 확인 후 머지).`;

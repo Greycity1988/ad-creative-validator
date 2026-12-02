@@ -148,6 +148,33 @@ def diff(old: list[str], new: list[str]) -> dict:
             "added_count": len(added), "removed_count": len(removed)}
 
 
+STALE_DAYS = 365   # verify_specs.py rejects an official document older than this unless it awaits confirmation
+WARN_DAYS = 30     # warn this many days before a document reaches that age
+
+
+def expiring_documents(today=None) -> list[dict]:
+    """Official documents that reach STALE_DAYS within WARN_DAYS: re-confirm them before the audit fails."""
+    from datetime import date
+    today = today or date.today()
+    found = {}
+    for yf in sorted(SPECS_DIR.glob("*.yaml")):
+        spec = yaml.safe_load(yf.read_text(encoding="utf-8")) or {}
+        for p in spec.get("placements", []):
+            if p.get("source_type") != "official_document" or not p.get("verified") or p.get("needs_confirmation"):
+                continue
+            try:
+                d = date.fromisoformat(str(p.get("source_date"))[:10])
+            except ValueError:
+                continue
+            days_left = STALE_DAYS - (today - d).days
+            if days_left <= WARN_DAYS:
+                key = (yf.stem, str(d))
+                entry = found.setdefault(key, {"id": yf.stem, "name": spec.get("platform", yf.stem),
+                                               "source_date": str(d), "days_left": days_left, "placements": 0})
+                entry["placements"] += 1
+    return sorted(found.values(), key=lambda e: e["days_left"])
+
+
 def run_monitor(update_baseline: bool = False) -> int:
     snapshots = load_snapshots()
     changes, results = [], []
@@ -233,6 +260,8 @@ def run_monitor(update_baseline: bool = False) -> int:
         "unchecked": [r for r in results if r["status"] in ("ERROR", "UNREADABLE")],
         # Platforms left out on purpose: no public page, or specs only in a downloadable file
         "excluded": [r for r in results if r["status"] == "EXCLUDED"],
+        # Official documents about to pass 12 months: confirm with the publisher or mark needs_confirmation
+        "expiring": expiring_documents(),
     }, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print("\n" + "=" * 60)
