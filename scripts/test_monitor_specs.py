@@ -133,6 +133,13 @@ class MonitorTest(unittest.TestCase):
         got = m.expiring_documents(today=date(2026, 12, 2))
         self.assertEqual([(e["source_date"], e["placements"], e["days_left"]) for e in got], [("2025-12-20", 1, 18)])
 
+    def test_a_confirmed_latest_edition_counts_from_the_check(self):
+        from datetime import date
+        self.spec("a", "", "placements:\n"
+                  "- {name: tnk, source_type: official_document, verified: true, source_date: '2025-12-01', latest_confirmed: '2026-12-02'}\n")
+        self.assertEqual(m.expiring_documents(today=date(2026, 12, 2)), [])
+        self.assertEqual(len(m.expiring_documents(today=date(2027, 11, 20))), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

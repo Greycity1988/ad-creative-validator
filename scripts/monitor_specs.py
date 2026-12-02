@@ -164,6 +164,8 @@ def expiring_documents(today=None) -> list[dict]:
                 continue
             try:
                 d = date.fromisoformat(str(p.get("source_date"))[:10])
+                if p.get("latest_confirmed"):  # still the newest edition as of that day
+                    d = max(d, date.fromisoformat(str(p["latest_confirmed"])[:10]))
             except ValueError:
                 continue
             days_left = STALE_DAYS - (today - d).days
