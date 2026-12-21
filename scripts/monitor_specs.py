@@ -112,8 +112,11 @@ def fingerprint(lines: list[str]) -> str:
 
 
 def fetch_url_content(url: str, timeout: int = 20) -> dict:
-    """Fetch the page (TLS verified) and return its spec lines."""
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,application/pdf"})
+    """Fetch the page (TLS verified) and return its spec lines.
+
+    Accept is */*: Naver's file server answers 406 to "text/html,application/pdf" but serves the same PDF to */*.
+    """
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as response:
             body = response.read()
