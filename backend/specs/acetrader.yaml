@@ -4,13 +4,13 @@ official_update_date: 2025-08 (NHN ACE 상품소개서 2025)
 official_source_name: NHN ACE 에이스트레이더 상품소개서 2025 (공식, nhnace.com에서 PDF 다운로드)
 official_source_url: https://www.nhnace.com/solutions/aceTrader/
 monitor_exclude: 규격이 상품소개서 PDF로만 제공돼 페이지 비교로 감시할 수 없음
-revision_summary: '2026-11-30 상품소개서(2025-08) 대조로 전면 갱신: 배너 14종 JPG·PNG 100KB 미만, 비디오 엔드카드 8종 100KB. 문서에 없는 네이티브·970×250·전면 320×480 등 추정 지면 삭제. 문서가 12개월을 넘어 전부 매체 확인 중'
+revision_summary: '2026-11-30 상품소개서(2025-08) 대조로 전면 갱신: 배너 14종 JPG·PNG 100KB 미만, 비디오 엔드카드 8종 100KB. 문서에 없는 네이티브·970×250·전면 320×480 등 추정 지면 삭제. 2026-12-21 2025-08판이 여전히 최신판임을 확인(latest_confirmed)'
 last_verified_date: '2026-11-30'
 description: PC·모바일 배너 14종, 비디오 엔드카드 8종 (100KB)
 verification:
-  status: partial
+  status: verified
   checked_on: '2026-11-30'
-  method: 'NHN ACE 상품소개서 2025(PDF, 2025-08-28 작성) 대조. 12개월 지난 문서라 매체 확인 중으로 표시 (원문 다운로드: https://www.nhnace.com/solutions/aceTrader/)'
+  method: 'NHN ACE 상품소개서 2025(PDF, 2025-08-28 작성) 대조 (원문 다운로드: https://www.nhnace.com/solutions/aceTrader/). 2026-12-21 운영자가 2025-08판이 여전히 최신판임을 확인(latest_confirmed)'
 placements:
 - name: 에이스트레이더 배너 120×600
   exact_width: 120
@@ -23,9 +23,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 160×600
   exact_width: 160
   exact_height: 600
@@ -34,9 +34,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 200×200
   exact_width: 200
   exact_height: 200
@@ -45,9 +45,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 250×250
   exact_width: 250
   exact_height: 250
@@ -56,9 +56,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 300×250
   exact_width: 300
   exact_height: 250
@@ -67,9 +67,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (PC·모바일 웹·앱), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (PC·모바일 웹·앱), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 300×600
   exact_width: 300
   exact_height: 600
@@ -78,9 +78,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (PC·모바일 웹), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (PC·모바일 웹), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 320×100
   exact_width: 320
   exact_height: 100
@@ -89,9 +89,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 320×50
   exact_width: 320
   exact_height: 50
@@ -100,9 +100,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 468×60
   exact_width: 468
   exact_height: 60
@@ -111,9 +111,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 728×90
   exact_width: 728
   exact_height: 90
@@ -122,9 +122,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 970×90
   exact_width: 970
   exact_height: 90
@@ -133,9 +133,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (PC), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 640×100
   exact_width: 640
   exact_height: 100
@@ -144,9 +144,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (모바일 웹·앱), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (모바일 웹·앱), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 640×200
   exact_width: 640
   exact_height: 200
@@ -155,9 +155,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (모바일 웹·앱), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (모바일 웹·앱), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 배너 640×960
   exact_width: 640
   exact_height: 960
@@ -166,9 +166,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 배너 (모바일 앱), JPG·PNG 등, 100KB 미만. 상품소개서 2025-08 기준이라 12개월이 지나 매체 확인 중
-  needs_confirmation: true
+  description: 배너 (모바일 앱), JPG·PNG 등, 100KB 미만. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 비디오 엔드카드 640×360
   exact_width: 640
   exact_height: 360
@@ -177,9 +177,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 640×360), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중
-  needs_confirmation: true
+  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 640×360), JPG·PNG, 100KB 이하. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 비디오 엔드카드 1280×720
   exact_width: 1280
   exact_height: 720
@@ -188,9 +188,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1280×720), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중
-  needs_confirmation: true
+  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1280×720), JPG·PNG, 100KB 이하. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 비디오 엔드카드 1920×1080
   exact_width: 1920
   exact_height: 1080
@@ -199,9 +199,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1920×1080), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중
-  needs_confirmation: true
+  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1920×1080), JPG·PNG, 100KB 이하. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 비디오 엔드카드 2560×1440
   exact_width: 2560
   exact_height: 1440
@@ -210,9 +210,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 2560×1440), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중
-  needs_confirmation: true
+  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 2560×1440), JPG·PNG, 100KB 이하. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 비디오 엔드카드 640×480
   exact_width: 640
   exact_height: 480
@@ -221,9 +221,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 640×480), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중
-  needs_confirmation: true
+  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 640×480), JPG·PNG, 100KB 이하. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 비디오 엔드카드 1280×960
   exact_width: 1280
   exact_height: 960
@@ -232,9 +232,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1280×960), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중
-  needs_confirmation: true
+  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1280×960), JPG·PNG, 100KB 이하. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 비디오 엔드카드 1440×1080
   exact_width: 1440
   exact_height: 1080
@@ -243,9 +243,9 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1440×1080), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중
-  needs_confirmation: true
+  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 1440×1080), JPG·PNG, 100KB 이하. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
 - name: 에이스트레이더 비디오 엔드카드 2048×1536
   exact_width: 2048
   exact_height: 1536
@@ -254,6 +254,6 @@ placements:
   verified: true
   source_type: official_document
   source_date: '2025-08-28'
+  latest_confirmed: '2026-12-21'
   source: https://www.nhnace.com/solutions/aceTrader/
-  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 2048×1536), JPG·PNG, 100KB 이하. 상품소개서 2025-08 기준이라 매체 확인 중
-  needs_confirmation: true
+  description: 앱 전면 비디오 광고의 엔드카드 이미지 (비디오와 같은 크기 2048×1536), JPG·PNG, 100KB 이하. 2026-12-21 기준 nhnace.com의 최신판(2025-08)으로 운영자 확인
